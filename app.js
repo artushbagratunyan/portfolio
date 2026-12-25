@@ -133,7 +133,6 @@ if(!nativeScrollMotion){
   const root=document.documentElement;
   const preference=matchMedia("(prefers-reduced-motion: reduce)");
   const targets=[...document.querySelectorAll(".section-heading,.about-panel,.stack-grid,#work .project")];
-  const covers=[...document.querySelectorAll("#work .project-art")];
   let scrollFrame=0;
   const clamp=(n)=>Math.min(1,Math.max(0,n));
   function measure(){
@@ -147,12 +146,8 @@ if(!nativeScrollMotion){
       const distance=Math.min(height,r.height)*(el.classList.contains("project")?.72:.85);
       return clamp((height-base)/Math.max(1,distance));
     });
-    const travel=covers.map(el=>{
-      const r=el.getBoundingClientRect();
-      return (1-2*clamp((height-r.top)/Math.max(1,height+r.height)))*19;
-    });
     root.style.setProperty("--page-progress",String(progress));
-    covers.forEach((el,i)=>el.style.setProperty("--brand-shift",travel[i].toFixed(1)+"px"));
+
     targets.forEach((el,i)=>{
       el.style.setProperty("--entry",String(reveal[i]));
       el.dataset.scrollShift=String((el.classList.contains("project")?16:19)*(1-reveal[i]));
@@ -171,4 +166,29 @@ if(!nativeScrollMotion){
   addEventListener("load",queue,{once:true});
   preference.addEventListener("change",sync);
   sync();
+}
+
+const brandCovers=[...document.querySelectorAll("#work .project-art")];
+if(brandCovers.length){
+  const policy=matchMedia("(prefers-reduced-motion: reduce)");
+  let brandFrame=0;
+  function updateBrandTravel(){
+    brandFrame=0;
+    if(policy.matches)return;
+    const height=document.documentElement.clientHeight;
+    const values=brandCovers.map(cover=>{
+      const rect=cover.getBoundingClientRect();
+      const phase=Math.min(1,Math.max(0,(height-rect.top)/Math.max(1,height+rect.height)));
+      return ((1-2*phase)*28).toFixed(1)+"px";
+    });
+    brandCovers.forEach((cover,i)=>{
+      if(cover.style.getPropertyValue("--brand-shift")!==values[i])cover.style.setProperty("--brand-shift",values[i]);
+    });
+  }
+  function queueBrandTravel(){if(!policy.matches&&!brandFrame)brandFrame=requestAnimationFrame(updateBrandTravel)}
+  addEventListener("scroll",queueBrandTravel,{passive:true});
+  addEventListener("resize",queueBrandTravel);
+  addEventListener("load",queueBrandTravel,{once:true});
+  policy.addEventListener("change",queueBrandTravel);
+  queueBrandTravel();
 }

@@ -95,18 +95,13 @@ dialog{background:#152127;color:var(--ink);border:1px solid #507269;border-radiu
 #work .project-atlas .project-brand{gap:clamp(9px,1.6vw,18px)}
 .atlas-globe{width:clamp(23px,3.4vw,42px);height:auto;flex:none;color:#a6dded;opacity:.92}
 .atlas-meridian{transform-box:fill-box;transform-origin:center}
-@keyframes logo-scroll-travel{from{translate:0 19px}to{translate:0 -19px}}
 @keyframes mast-settle{from{opacity:.78;translate:0 9px}to{opacity:1;translate:0 0}}
 @media(prefers-reduced-motion:no-preference){
   .mast-inner>div{animation:mast-settle .46s cubic-bezier(.2,.75,.36,1) both}
   .mast-inner>.mast-notes{animation-delay:70ms}
   #work .project{transition:transform .22s ease,border-color .2s ease,box-shadow .2s ease}
   .atlas-meridian{transition:transform .32s ease}
-  @supports (animation-timeline: scroll(root block)) and (animation-timeline: view(block)) and (animation-range: entry 0% entry 100%) {
-    #work .project-art{view-timeline:--logo-travel block}
-    #work .project-brand{animation:logo-scroll-travel linear both;animation-timeline:--logo-travel;animation-range:cover 0% cover 100%}
-  }
-  .scroll-fallback #work .project-brand{translate:0 var(--brand-shift,0px)}
+  #work .project-brand{translate:0 var(--brand-shift,0px)}
   @media(hover:hover) and (pointer:fine){
     #work .project:hover{transform:translateY(-4px)}
     #work .project-atlas .project-art:hover .atlas-meridian{transform:scaleX(.63)}
