@@ -134,6 +134,9 @@ if(workMotionButton){
   const motionControls=document.querySelector("#page-motion-controls");
   const label=document.querySelector("#page-motion-label"), hint=document.querySelector("#page-motion-hint");
   const cards=[...document.querySelectorAll("#work .project")].map(card=>({cover:card.querySelector(".project-art"),brand:card.querySelector(".project-brand"),copy:card.querySelector(".project-content")}));
+  const nav=document.querySelector(".header nav");
+  const navItems=nav?[...nav.querySelectorAll('a[href^="#"]')].map(link=>({link,section:document.querySelector(link.getAttribute("href"))})).filter(item=>item.section):[];
+  const stack=document.querySelector(".stack-grid"),tiles=stack?[...stack.children]:[];
   const key="ab-portfolio-page-motion";
   const clamp=value=>Math.max(0,Math.min(1,value));
   let explicit=null,running=false,queued=0;
@@ -141,8 +144,20 @@ if(workMotionButton){
   const set=(element,key,value)=>{if(element.style.getPropertyValue(key)!==value)element.style.setProperty(key,value)};
   function render(){
     queued=0;
-    if(!running)return;
     const height=root.clientHeight,max=root.scrollHeight-height;
+    const active=navItems.filter(item=>item.section.getBoundingClientRect().top<=height*.35).at(-1)?.link;
+    const underline=active?{left:active.offsetLeft,width:active.offsetWidth}:null;
+    for(const {link} of navItems){
+      if(link===active&&link.getAttribute("aria-current")!=="location")link.setAttribute("aria-current","location");
+      if(link!==active&&link.hasAttribute("aria-current"))link.removeAttribute("aria-current");
+    }
+    if(nav){
+      set(nav,"--nav-visible",underline?.width?"1":"0");
+      if(underline?.width){set(nav,"--nav-x",underline.left+"px");set(nav,"--nav-width",underline.width+"px");}
+    }
+    if(!running)return;
+    const stackBounds=stack?.getBoundingClientRect();
+    const stackPhase=stackBounds?clamp((height-stackBounds.top)/Math.max(1,Math.min(height,stackBounds.height)*1.13)):1;
     const rows=cards.map(({cover})=>{
       const rect=cover.getBoundingClientRect(),phase=clamp((height-rect.top)/Math.max(1,height+rect.height));
       const reveal=clamp((height-rect.top)/Math.max(1,Math.min(height,rect.height)*.84));
@@ -157,8 +172,13 @@ if(workMotionButton){
       set(copy,"--copy-shift",((1-reveal)*22).toFixed(1)+"px");
       set(copy,"--copy-opacity",(.81+.19*reveal).toFixed(3));
     });
+    tiles.forEach((tile,i)=>{
+      const reveal=clamp((stackPhase-i*.12)/.60);
+      set(tile,"--tile-shift",((1-reveal)*23).toFixed(1)+"px");
+      set(tile,"--tile-opacity",(.59+.41*reveal).toFixed(3));
+    });
   }
-  function queue(){if(running&&!queued)queued=requestAnimationFrame(render)}
+  function queue(){if(!queued)queued=requestAnimationFrame(render)}
   function sync(){
     running=explicit===null?!preference.matches:explicit;
     root.dataset.pageMotion=running?"on":"off";
@@ -167,7 +187,21 @@ if(workMotionButton){
     label.textContent=running?"Motion on":"Motion off";
     hint.textContent=running?"Scroll to see the effect":"Enable to animate on scroll";
     if(!running&&queued){cancelAnimationFrame(queued);queued=0}
-    if(running)queue();
+    queue();
+  }
+  for(const {cover} of cards){
+    let glowFrame=0,x=0,y=0;
+    cover.addEventListener("pointermove",event=>{
+      if(!running||event.pointerType==="touch")return;
+      x=event.clientX;y=event.clientY;
+      if(glowFrame)return;
+      glowFrame=requestAnimationFrame(()=>{
+        glowFrame=0;if(!running)return;
+        const r=cover.getBoundingClientRect();
+        set(cover,"--glow-x",(clamp((x-r.left)/Math.max(1,r.width))*100).toFixed(1)+"%");
+        set(cover,"--glow-y",(clamp((y-r.top)/Math.max(1,r.height))*100).toFixed(1)+"%");
+      });
+    },{passive:true});
   }
   workMotionButton.addEventListener("click",()=>{
     explicit=!running;

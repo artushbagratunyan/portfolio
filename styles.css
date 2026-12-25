@@ -106,3 +106,40 @@ html[data-page-motion=on][data-page-motion-override=true] .mast-inner>div{animat
 html[data-page-motion=on][data-page-motion-override=true] #work .project,
 html[data-page-motion=on][data-page-motion-override=true] .atlas-meridian{transition-duration:.23s!important}
 @media(max-width:760px){.work-tools{margin-top:9px}.motion-controls{margin-top:2px}#page-motion{min-height:41px}}
+
+/* Secondary motion: navigation, project details, and interactive covers. */
+.header nav{position:relative}
+.header nav a[aria-current=location]{color:var(--ink)}
+.nav-beam{display:none;position:absolute;bottom:-8px;left:0;width:var(--nav-width,0px);height:2px;border-radius:2px;background:var(--mint);translate:var(--nav-x,0px) 0;pointer-events:none;opacity:var(--nav-visible,0)}
+html[data-page-motion=on] .nav-beam{display:block;transition:translate .32s cubic-bezier(.2,.7,.25,1),width .32s cubic-bezier(.2,.7,.25,1),opacity .16s ease}
+.masthead h1 .identity-reveal{display:inline-block;color:inherit}
+@keyframes identity-unmask{from{clip-path:inset(0 0 105% 0);translate:0 13px}to{clip-path:inset(0 0 -14% 0);translate:0 0}}
+html[data-page-motion=on] .masthead h1 .identity-reveal{animation:identity-unmask .64s cubic-bezier(.2,.72,.25,1) both}
+.mast-notes a span{display:inline-block}
+html[data-page-motion=on] .mast-notes a span{transition:translate .22s ease}
+html[data-page-motion=on] .mast-notes a:hover span,html[data-page-motion=on] .mast-notes a:focus-visible span{translate:0 5px}
+html[data-page-motion=on] .stack-grid>div{translate:0 var(--tile-shift,0px);opacity:var(--tile-opacity,1)}
+@keyframes project-dialog-in{from{opacity:0;translate:0 22px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+@keyframes project-dialog-backdrop{from{opacity:0}to{opacity:1}}
+@keyframes detail-line-in{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}
+html[data-page-motion=on] #project-dialog[open]{animation:project-dialog-in .32s cubic-bezier(.2,.75,.25,1) both}
+html[data-page-motion=on] #project-dialog[open]::backdrop{animation:project-dialog-backdrop .25s ease-out both}
+html[data-page-motion=on] #project-dialog[open] #dialog-title,
+html[data-page-motion=on] #project-dialog[open] #dialog-detail,
+html[data-page-motion=on] #project-dialog[open] #dialog-link{animation:detail-line-in .28s ease-out both}
+html[data-page-motion=on] #project-dialog[open] #dialog-title{animation-delay:45ms}
+html[data-page-motion=on] #project-dialog[open] #dialog-detail{animation-delay:95ms}
+html[data-page-motion=on] #project-dialog[open] #dialog-link{animation-delay:145ms}
+@media(hover:hover) and (pointer:fine){
+  html[data-page-motion=on] #work .project-art::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .22s ease;background:radial-gradient(circle 158px at var(--glow-x,50%) var(--glow-y,50%),color-mix(in srgb,var(--cover-accent) 30%,transparent),transparent 100%)}
+  html[data-page-motion=on] #work .project-art:hover::after{opacity:1}
+}
+html[data-page-motion=on][data-page-motion-override=true] .nav-beam,
+html[data-page-motion=on][data-page-motion-override=true] .mast-notes a span,
+html[data-page-motion=on][data-page-motion-override=true] #work .project-art::after{transition-duration:.25s!important}
+html[data-page-motion=on][data-page-motion-override=true] .masthead h1 .identity-reveal{animation-duration:.64s!important}
+html[data-page-motion=on][data-page-motion-override=true] #project-dialog[open],
+html[data-page-motion=on][data-page-motion-override=true] #project-dialog[open]::backdrop,
+html[data-page-motion=on][data-page-motion-override=true] #project-dialog[open] #dialog-title,
+html[data-page-motion=on][data-page-motion-override=true] #project-dialog[open] #dialog-detail,
+html[data-page-motion=on][data-page-motion-override=true] #project-dialog[open] #dialog-link{animation-duration:.28s!important}
