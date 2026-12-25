@@ -126,3 +126,43 @@ if(sculpture && canvas && toggle && ctx){
   });
   ["pointerup","pointercancel","lostpointercapture"].forEach(event=>canvas.addEventListener(event,()=>{drag=null}));
 }
+
+const nativeScrollMotion=CSS.supports("animation-timeline","scroll(root block)")&&
+  CSS.supports("animation-timeline","view(block)")&&CSS.supports("animation-range","entry 0% entry 100%");
+if(!nativeScrollMotion){
+  const root=document.documentElement;
+  const preference=matchMedia("(prefers-reduced-motion: reduce)");
+  const targets=[...document.querySelectorAll(".section-heading,.about-panel,.stack-grid,#work .project")];
+  let scrollFrame=0;
+  const clamp=(n)=>Math.min(1,Math.max(0,n));
+  function measure(){
+    scrollFrame=0;
+    if(preference.matches)return;
+    const height=root.clientHeight,maxScroll=root.scrollHeight-height;
+    const progress=maxScroll>0?clamp(scrollY/maxScroll):0;
+    const reveal=targets.map(el=>{
+      const r=el.getBoundingClientRect();
+      const base=r.top-(parseFloat(el.dataset.scrollShift||"0"));
+      const distance=Math.min(height,r.height)*(el.classList.contains("project")?.72:.85);
+      return clamp((height-base)/Math.max(1,distance));
+    });
+    root.style.setProperty("--page-progress",String(progress));
+    targets.forEach((el,i)=>{
+      el.style.setProperty("--entry",String(reveal[i]));
+      el.dataset.scrollShift=String((el.classList.contains("project")?16:19)*(1-reveal[i]));
+    });
+  }
+  function queue(){
+    if(!preference.matches&&!scrollFrame)scrollFrame=requestAnimationFrame(measure);
+  }
+  function sync(){
+    root.classList.toggle("scroll-fallback",!preference.matches);
+    if(preference.matches){targets.forEach(el=>delete el.dataset.scrollShift)}
+    else queue();
+  }
+  addEventListener("scroll",queue,{passive:true});
+  addEventListener("resize",queue);
+  addEventListener("load",queue,{once:true});
+  preference.addEventListener("change",sync);
+  sync();
+}
