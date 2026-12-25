@@ -145,7 +145,8 @@ if(workMotionButton){
   function render(){
     queued=0;
     const height=root.clientHeight,max=root.scrollHeight-height;
-    const active=navItems.filter(item=>item.section.getBoundingClientRect().top<=height*.35).at(-1)?.link;
+    const atBottom=max>0&&scrollY>=max-5;
+    const active=navItems.filter(item=>item.link.offsetWidth>0&&item.section.getBoundingClientRect().top<=(atBottom?height:height*.35)).at(-1)?.link;
     const underline=active?{left:active.offsetLeft,width:active.offsetWidth}:null;
     for(const {link} of navItems){
       if(link===active&&link.getAttribute("aria-current")!=="location")link.setAttribute("aria-current","location");
