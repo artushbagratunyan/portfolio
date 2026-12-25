@@ -127,68 +127,62 @@ if(sculpture && canvas && toggle && ctx){
   ["pointerup","pointercancel","lostpointercapture"].forEach(event=>canvas.addEventListener(event,()=>{drag=null}));
 }
 
-const nativeScrollMotion=CSS.supports("animation-timeline","scroll(root block)")&&
-  CSS.supports("animation-timeline","view(block)")&&CSS.supports("animation-range","entry 0% entry 100%");
-if(!nativeScrollMotion){
-  const root=document.documentElement;
-  const preference=matchMedia("(prefers-reduced-motion: reduce)");
-  const targets=[...document.querySelectorAll(".section-heading,.about-panel,.stack-grid,#work .project")];
-  let scrollFrame=0;
-  const clamp=(n)=>Math.min(1,Math.max(0,n));
-  function measure(){
-    scrollFrame=0;
-    if(preference.matches)return;
-    const height=root.clientHeight,maxScroll=root.scrollHeight-height;
-    const progress=maxScroll>0?clamp(scrollY/maxScroll):0;
-    const reveal=targets.map(el=>{
-      const r=el.getBoundingClientRect();
-      const base=r.top-(parseFloat(el.dataset.scrollShift||"0"));
-      const distance=Math.min(height,r.height)*(el.classList.contains("project")?.72:.85);
-      return clamp((height-base)/Math.max(1,distance));
-    });
-    root.style.setProperty("--page-progress",String(progress));
 
-    targets.forEach((el,i)=>{
-      el.style.setProperty("--entry",String(reveal[i]));
-      el.dataset.scrollShift=String((el.classList.contains("project")?16:19)*(1-reveal[i]));
+const workMotionButton=document.querySelector("#page-motion");
+if(workMotionButton){
+  const root=document.documentElement, preference=matchMedia("(prefers-reduced-motion: reduce)");
+  const motionControls=document.querySelector("#page-motion-controls");
+  const label=document.querySelector("#page-motion-label"), hint=document.querySelector("#page-motion-hint");
+  const cards=[...document.querySelectorAll("#work .project")].map(card=>({cover:card.querySelector(".project-art"),brand:card.querySelector(".project-brand"),copy:card.querySelector(".project-content")}));
+  const key="ab-portfolio-page-motion";
+  const clamp=value=>Math.max(0,Math.min(1,value));
+  let explicit=null,running=false,queued=0;
+  try{const saved=localStorage.getItem(key);if(saved==="on"||saved==="off")explicit=saved==="on"}catch{}
+  const set=(element,key,value)=>{if(element.style.getPropertyValue(key)!==value)element.style.setProperty(key,value)};
+  function render(){
+    queued=0;
+    if(!running)return;
+    const height=root.clientHeight,max=root.scrollHeight-height;
+    const rows=cards.map(({cover})=>{
+      const rect=cover.getBoundingClientRect(),phase=clamp((height-rect.top)/Math.max(1,height+rect.height));
+      const reveal=clamp((height-rect.top)/Math.max(1,Math.min(height,rect.height)*.84));
+      return {phase,reveal};
+    });
+    set(root,"--page-progress",(max>0?clamp(scrollY/max):0).toFixed(4));
+    cards.forEach(({cover,copy},i)=>{
+      const {phase,reveal}=rows[i];
+      set(cover,"--brand-shift",((1-2*phase)*52).toFixed(1)+"px");
+      set(cover,"--brand-scale",(.91+.15*Math.sin(Math.PI*phase)).toFixed(3));
+      set(cover,"--brand-spot",(22+56*phase).toFixed(1)+"%");
+      set(copy,"--copy-shift",((1-reveal)*22).toFixed(1)+"px");
+      set(copy,"--copy-opacity",(.81+.19*reveal).toFixed(3));
     });
   }
-  function queue(){
-    if(!preference.matches&&!scrollFrame)scrollFrame=requestAnimationFrame(measure);
-  }
+  function queue(){if(running&&!queued)queued=requestAnimationFrame(render)}
   function sync(){
-    root.classList.toggle("scroll-fallback",!preference.matches);
-    if(preference.matches){targets.forEach(el=>delete el.dataset.scrollShift)}
-    else queue();
+    running=explicit===null?!preference.matches:explicit;
+    root.dataset.pageMotion=running?"on":"off";
+    root.dataset.pageMotionOverride=String(explicit===true);
+    workMotionButton.setAttribute("aria-pressed",String(running));
+    label.textContent=running?"Motion on":"Motion off";
+    hint.textContent=running?"Scroll to see the effect":"Enable to animate on scroll";
+    if(!running&&queued){cancelAnimationFrame(queued);queued=0}
+    if(running)queue();
   }
+  workMotionButton.addEventListener("click",()=>{
+    explicit=!running;
+    try{localStorage.setItem(key,explicit?"on":"off")}catch{}
+    sync();
+    if(running){
+      const inView=cards.find(({cover})=>{const r=cover.getBoundingClientRect();return r.bottom>0&&r.top<root.clientHeight});
+      inView?.brand.animate?.([{transform:"scale(.91)"},{transform:"scale(1.045)",offset:.65},{transform:"scale(1)"}],
+        {duration:430,easing:"ease-out"});
+    }
+  });
   addEventListener("scroll",queue,{passive:true});
   addEventListener("resize",queue);
   addEventListener("load",queue,{once:true});
   preference.addEventListener("change",sync);
+  motionControls.hidden=false;
   sync();
-}
-
-const brandCovers=[...document.querySelectorAll("#work .project-art")];
-if(brandCovers.length){
-  const policy=matchMedia("(prefers-reduced-motion: reduce)");
-  let brandFrame=0;
-  function updateBrandTravel(){
-    brandFrame=0;
-    if(policy.matches)return;
-    const height=document.documentElement.clientHeight;
-    const values=brandCovers.map(cover=>{
-      const rect=cover.getBoundingClientRect();
-      const phase=Math.min(1,Math.max(0,(height-rect.top)/Math.max(1,height+rect.height)));
-      return ((1-2*phase)*28).toFixed(1)+"px";
-    });
-    brandCovers.forEach((cover,i)=>{
-      if(cover.style.getPropertyValue("--brand-shift")!==values[i])cover.style.setProperty("--brand-shift",values[i]);
-    });
-  }
-  function queueBrandTravel(){if(!policy.matches&&!brandFrame)brandFrame=requestAnimationFrame(updateBrandTravel)}
-  addEventListener("scroll",queueBrandTravel,{passive:true});
-  addEventListener("resize",queueBrandTravel);
-  addEventListener("load",queueBrandTravel,{once:true});
-  policy.addEventListener("change",queueBrandTravel);
-  queueBrandTravel();
 }

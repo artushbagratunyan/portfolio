@@ -9,8 +9,8 @@
   <meta property="og:description" content="Web applications, education, and interactive 3D.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=atlas-motion-2">
-  <script src="./app.js?v=atlas-motion-2" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=visible-motion">
+  <script src="./app.js?v=visible-motion" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -50,7 +50,10 @@
     </figure>
   </section>
   <section id="work" class="shell section" aria-labelledby="work-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">01</span> / PORTFOLIO</p><h2 id="work-title">Selected work<span class="mint">.</span></h2></div><p>One personal build and four team projects. Each card shows what I worked on.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">01</span> / PORTFOLIO</p><h2 id="work-title">Selected work<span class="mint">.</span></h2></div><div class="work-tools"><p>One personal build and four team projects. Each card shows what I worked on.</p><div class="motion-controls" id="page-motion-controls" hidden>
+      <button id="page-motion" type="button" aria-pressed="false"><span class="motion-dot" aria-hidden="true"></span><span id="page-motion-label">Motion off</span></button>
+      <small id="page-motion-hint">Enable to animate on scroll</small>
+    </div></div></div>
     <div class="projects" aria-label="Project case studies"><article class="project project-featured project-garagex">
   <a class="project-art" href="#case-garagex" data-case="garagex" aria-label="Read about GarageX">
     <span class="project-brand" aria-hidden="true"><img class="project-brand-mark" src="./art/garagex-mark.svg" alt="" width="120" height="120"><span class="project-brand-word">Garage<span>X</span></span></span>
