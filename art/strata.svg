@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="450" viewBox="0 0 1100 450"><title>Strata</title>
+<defs><linearGradient id="face" x2=".8" y2="1"><stop stop-color="#b6e7e0"/><stop offset=".42" stop-color="#60918e"/><stop offset="1" stop-color="#203e44"/></linearGradient><linearGradient id="edge" x2=".2" y2="1"><stop stop-color="#78eace"/><stop offset="1" stop-color="#1e4140"/></linearGradient><radialGradient id="shade"><stop stop-color="#315051" stop-opacity=".65"/><stop offset="1" stop-color="#0b1014" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="550" cy="375" rx="322" ry="74" fill="url(#shade)"/>
+<g stroke-linejoin="round" stroke-width="1.6">
+<path d="m383 370 185-60 166 37-179 69Z" fill="#18282d" stroke="#3c5c61"/>
+<path d="M383 370v11l174 47 177-69v-12l-179 69Z" fill="#132026" stroke="#325050"/>
+<path d="m403 295 164-52 138 28-157 67Z" fill="url(#face)" stroke="#8ec5bd"/>
+<path d="M403 295v36l145 38v-31Z" fill="#345258" stroke="#83bfb2"/>
+<path d="m548 338 157-67v32l-157 66Z" fill="#1b373d" stroke="#548e86"/>
+<path d="m452 217 163-68 121 25-160 74Z" fill="url(#face)" stroke="#bfefe2"/>
+<path d="M452 217v35l124 32v-36Z" fill="url(#edge)" stroke="#8dd2bc"/>
+<path d="m576 248 160-74v36l-160 74Z" fill="#2a454d" stroke="#77b2a7"/>
+<path d="m503 145 115-58 107 30-111 69Z" fill="url(#face)" stroke="#a9e1d7"/>
+<path d="M503 145v37l111 42v-38Z" fill="#3d6467" stroke="#9bcec7"/>
+<path d="m614 186 111-69v38l-111 69Z" fill="#233e45" stroke="#63a59a"/>
+<path d="m545 75 71-43 62 19-67 45Z" fill="#c1e9de" stroke="#dbfff1"/>
+<path d="M545 75v18l66 24V96m0 0 67-45v18l-67 48" fill="#537e7b" stroke="#a2d7c9"/>
+<path d="m452 230 124 32 160-72m-333 117 145 40 157-65" fill="none" stroke="#79f2d3" stroke-opacity=".7"/>
+</g></svg>

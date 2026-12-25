@@ -1,6 +1,6 @@
 # Artush Bagratunyan · Portfolio
 
-A static full-stack developer portfolio with original procedural graphics. The featured GarageX paint study uses an original SVG coupe and four optional interactive swatches. The drawing and project content work without JavaScript.
+A static full-stack developer portfolio with original procedural graphics. Strata is an original procedural 3D sculpture drawn with Canvas and perspective-projected geometry. It can be paused, respects reduced-motion preferences, and has an SVG fallback. The project content works without JavaScript.
 
 ## Preview locally
 
