@@ -133,6 +133,7 @@ if(!nativeScrollMotion){
   const root=document.documentElement;
   const preference=matchMedia("(prefers-reduced-motion: reduce)");
   const targets=[...document.querySelectorAll(".section-heading,.about-panel,.stack-grid,#work .project")];
+  const covers=[...document.querySelectorAll("#work .project-art")];
   let scrollFrame=0;
   const clamp=(n)=>Math.min(1,Math.max(0,n));
   function measure(){
@@ -146,7 +147,12 @@ if(!nativeScrollMotion){
       const distance=Math.min(height,r.height)*(el.classList.contains("project")?.72:.85);
       return clamp((height-base)/Math.max(1,distance));
     });
+    const travel=covers.map(el=>{
+      const r=el.getBoundingClientRect();
+      return (1-2*clamp((height-r.top)/Math.max(1,height+r.height)))*19;
+    });
     root.style.setProperty("--page-progress",String(progress));
+    covers.forEach((el,i)=>el.style.setProperty("--brand-shift",travel[i].toFixed(1)+"px"));
     targets.forEach((el,i)=>{
       el.style.setProperty("--entry",String(reveal[i]));
       el.dataset.scrollShift=String((el.classList.contains("project")?16:19)*(1-reveal[i]));
