@@ -40,3 +40,18 @@ dialog{background:#152127;color:var(--ink);border:1px solid #507269;border-radiu
 #work .project-content{border-top:1px solid var(--line);background:radial-gradient(ellipse at -10% 0,color-mix(in srgb,var(--cover-accent) 8%,transparent),transparent 68%),var(--panel)}
 #work .project-featured{grid-column:1/-1}
 @media(min-width:900px){#work .project-featured{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}#work .project-featured .project-art{height:100%;min-height:276px}#work .project-featured .project-content{border-top:0;border-left:1px solid var(--line);justify-content:center;padding:clamp(22px,4vw,48px)}#work .project-featured .project-content .text-link{margin-top:5px}#work .project-featured h3{font-size:clamp(2.35rem,4vw,4.2rem)}#work .project-featured .no-script-case{grid-column:1/-1}}
+
+/* Clean photo crops, not UI mockups. The surrounding site palette is unchanged. */
+#work .project-art{aspect-ratio:1.92;background:#0b1014}
+#work .project-art::after{content:none}
+#work .project-art img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform:none}
+#work .project-art:hover img,#work .project-art:focus-visible img{transform:scale(1.031)}
+#work .project-atlas .project-art img{object-fit:contain;background:#08090b}
+#work .project-ventum .project-art img{object-position:50% 39%}
+#work .project-learn .project-art img{object-position:50% 43%}
+#work .project-links{display:flex;flex-wrap:wrap;align-items:center;gap:7px 17px;margin-top:auto}
+#work .project-links .text-link{margin-top:0}
+#work .case-link{color:var(--muted);font-size:.85rem;font-weight:700}
+#work .case-link:hover{color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.foot-links{display:flex;gap:8px 24px;flex-wrap:wrap;justify-content:flex-end}
+.credits{padding:32px 0 64px}.credits h1{font-size:clamp(2.2rem,6vw,4rem);margin:17px 0 13px;line-height:1.05}.credits p,.credits li{color:var(--muted);max-width:72ch}.credits li{padding:5px 0}.credits a:not(.button){color:var(--mint);text-decoration:underline;text-underline-offset:3px}
