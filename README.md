@@ -1,6 +1,6 @@
 # Artush Bagratunyan · Portfolio
 
-A static full-stack developer portfolio with original procedural graphics. The first screen uses a Canvas 2D renderer with perspective-projected 3D geometry; the rest of the site works without JavaScript. Motion can be paused and starts paused for visitors who prefer reduced motion.
+A static full-stack developer portfolio with original procedural graphics. The featured GarageX paint study uses an original SVG coupe and four optional interactive swatches. The drawing and project content work without JavaScript.
 
 ## Preview locally
 
