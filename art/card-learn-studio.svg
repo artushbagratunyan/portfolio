@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520"><title>Easy Learn — a coding lesson illustration</title><defs>
+  <linearGradient id="cover-bg" x2="1" y2="1"><stop stop-color="#352555"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+  <radialGradient id="cover-glow"><stop stop-color="#bda1ff" stop-opacity=".25"/><stop offset="1" stop-color="#bda1ff" stop-opacity="0"/></radialGradient>
+  <pattern id="cover-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#bda1ff" opacity=".13"/></pattern>
+  <filter id="drop"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#080510" flood-opacity=".65"/></filter>
+</defs><rect width="960" height="520" fill="url(#cover-bg)"/><rect width="960" height="520" fill="url(#cover-grid)"/><ellipse cx="518" cy="233" rx="472" ry="267" fill="url(#cover-glow)"/>
+<rect x="27" y="27" width="906" height="466" rx="17" fill="none" stroke="#bda1ff" stroke-opacity=".30"/>
+<path d="M27 97V55q0-28 28-28h53m747 0h50q28 0 28 28v43m0 329v38q0 28-28 28h-51m-746 0H55q-28 0-28-28v-41" fill="none" stroke="#bda1ff" stroke-opacity=".64" stroke-width="2"/>
+
+<g filter="url(#drop)">
+<rect x="126" y="89" width="708" height="342" rx="15" fill="#141728" stroke="#7e68aa" stroke-width="1.5"/>
+<path d="M126 132h708M329 132v299" fill="none" stroke="#4e486c" stroke-width="2"/>
+<g fill="#aa94d9"><circle cx="150" cy="111" r="4"/><circle cx="165" cy="111" r="4"/><circle cx="180" cy="111" r="4"/></g>
+<text x="211" y="116" font-family="ui-monospace, monospace" fill="#ded4f4" font-size="13" letter-spacing="2">EASY LEARN / MISSION MODE</text>
+<text x="151" y="170" font-family="ui-monospace, monospace" fill="#bda1ff" font-size="14" letter-spacing="2">HTML ISLAND</text>
+<rect x="148" y="190" width="158" height="37" rx="7" fill="#352850" stroke="#695689" stroke-width="1.5"/><text x="163" y="214" font-family="ui-monospace, monospace" fill="#f2e9ff" font-size="13">01  First words</text><text x="155" y="252" font-family="ui-monospace, monospace" fill="#b5aed6" font-size="13">02  Links</text><text x="155" y="283" font-family="ui-monospace, monospace" fill="#b5aed6" font-size="13">03  Lists</text>
+<path d="m178 346 50-29 57 28-51 29Z" fill="#7960b3"/><path d="M178 346v17l56 31v-20m0 0 51-29v17l-51 32" fill="#473464" stroke="#a487db"/>
+<rect x="352" y="153" width="459" height="169" rx="10" fill="#0f1422" stroke="#383850" stroke-width="1.5"/>
+<text x="373" y="178" font-family="ui-monospace, monospace" fill="#a7b6d7" font-size="12">index.html</text><text x="375" y="225" font-family="ui-monospace, monospace" fill="#77789c" font-size="14">01</text><text x="411" y="225" font-family="ui-monospace, monospace" fill="#d5b8ff" font-size="21">&lt;p>Hello, world!&lt;/p></text><text x="375" y="256" font-family="ui-monospace, monospace" fill="#77789c" font-size="14">02</text>
+<rect x="352" y="338" width="459" height="70" rx="8" fill="#21213a" stroke="#4f4e74" stroke-width="1.5"/><text x="372" y="379" font-family="ui-monospace, monospace" fill="#c9bcf4" font-size="13" letter-spacing="2">MISSION READY</text>
+<rect x="684" y="353" width="104" height="39" rx="9" fill="#c0a2fd"/><path d="m716 373 8 7 15-17" stroke="#241c37" fill="none" stroke-width="3"/>
+</g><text x="92" y="470" font-family="ui-monospace, monospace" fill="#cbb4f7" font-size="14" letter-spacing="2">02  /  LEARN BY DOING</text></svg>

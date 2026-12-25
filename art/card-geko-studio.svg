@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520"><title>GEKO — multilingual education interface illustration</title><defs>
+  <linearGradient id="cover-bg" x2="1" y2="1"><stop stop-color="#30273d"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+  <radialGradient id="cover-glow"><stop stop-color="#f1b7bd" stop-opacity=".25"/><stop offset="1" stop-color="#f1b7bd" stop-opacity="0"/></radialGradient>
+  <pattern id="cover-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#f1b7bd" opacity=".13"/></pattern>
+  <filter id="drop"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#080510" flood-opacity=".65"/></filter>
+</defs><rect width="960" height="520" fill="url(#cover-bg)"/><rect width="960" height="520" fill="url(#cover-grid)"/><ellipse cx="518" cy="233" rx="472" ry="267" fill="url(#cover-glow)"/>
+<rect x="27" y="27" width="906" height="466" rx="17" fill="none" stroke="#f1b7bd" stroke-opacity=".30"/>
+<path d="M27 97V55q0-28 28-28h53m747 0h50q28 0 28 28v43m0 329v38q0 28-28 28h-51m-746 0H55q-28 0-28-28v-41" fill="none" stroke="#f1b7bd" stroke-opacity=".64" stroke-width="2"/>
+
+<g filter="url(#drop)">
+<rect x="126" y="92" width="708" height="332" rx="18" fill="#1e1724" stroke="#8e6d86" stroke-width="1.5"/>
+<path d="M126 139h708" stroke="#5e4966" stroke-width="1.5"/>
+<circle cx="152" cy="116" r="4" fill="#f0b8ae"/><circle cx="168" cy="116" r="4" fill="#e7b2d4"/><circle cx="184" cy="116" r="4" fill="#b991d4"/>
+<text x="219" y="121" font-family="ui-monospace, monospace" fill="#edc9db" font-size="14" font-weight="700" letter-spacing="2">GEKO / EDUCATION</text>
+<rect x="150" y="157" width="660" height="151" rx="12" fill="#513b5b" stroke="#966e92" stroke-width="1.5"/>
+<path d="M597 177l34 71 30-49 35 59 31-48 48 78H563Z" fill="#c488af" opacity=".75"/>
+<circle cx="727" cy="200" r="22" fill="#ffbe9d"/><path d="M565 289h224" stroke="#f0bcd0" stroke-opacity=".55"/>
+<text x="173" y="215" font-family="ui-monospace, monospace" fill="#fff0ec" font-size="35" font-weight="700">Learn together.</text><text x="175" y="245" font-family="ui-monospace, monospace" fill="#f0cbdc" font-size="12" letter-spacing="1.6">THREE LANGUAGES. ONE CLASSROOM.</text>
+<rect x="173" y="267" width="107" height="19" rx="8" fill="#edaab8" opacity=".92"/>
+<rect x="151" y="332" width="200" height="67" rx="10" fill="#35283d" stroke="#7e5a76" stroke-width="1.5"/><text x="169" y="373" font-family="ui-monospace, monospace" fill="#ffd5e5" font-size="19" font-weight="700">HY</text><path d="M211 358h95m-95 14h73" stroke="#a481a6" stroke-width="3" stroke-linecap="round"/><rect x="380" y="332" width="200" height="67" rx="10" fill="#35283d" stroke="#7e5a76" stroke-width="1.5"/><text x="398" y="373" font-family="ui-monospace, monospace" fill="#ffd5e5" font-size="19" font-weight="700">EN</text><path d="M440 358h95m-95 14h73" stroke="#a481a6" stroke-width="3" stroke-linecap="round"/><rect x="609" y="332" width="200" height="67" rx="10" fill="#35283d" stroke="#7e5a76" stroke-width="1.5"/><text x="627" y="373" font-family="ui-monospace, monospace" fill="#ffd5e5" font-size="19" font-weight="700">RU</text><path d="M669 358h95m-95 14h73" stroke="#a481a6" stroke-width="3" stroke-linecap="round"/>
+</g><text x="70" y="470" font-family="ui-monospace, monospace" fill="#e4b5cd" font-size="14" letter-spacing="2">04  /  MULTILINGUAL LEARNING</text></svg>

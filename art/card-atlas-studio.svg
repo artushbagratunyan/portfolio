@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520"><title>ATLAS — cartography illustration</title><defs>
+  <linearGradient id="cover-bg" x2="1" y2="1"><stop stop-color="#173347"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+  <radialGradient id="cover-glow"><stop stop-color="#91d9ff" stop-opacity=".25"/><stop offset="1" stop-color="#91d9ff" stop-opacity="0"/></radialGradient>
+  <pattern id="cover-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#91d9ff" opacity=".13"/></pattern>
+  <filter id="drop"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#080510" flood-opacity=".65"/></filter><clipPath id="world"><circle r="176"/></clipPath><linearGradient id="land" x2="1" y2="1"><stop stop-color="#77c8bd"/><stop offset="1" stop-color="#337197"/></linearGradient>
+</defs><rect width="960" height="520" fill="url(#cover-bg)"/><rect width="960" height="520" fill="url(#cover-grid)"/><ellipse cx="518" cy="233" rx="472" ry="267" fill="url(#cover-glow)"/>
+<rect x="27" y="27" width="906" height="466" rx="17" fill="none" stroke="#91d9ff" stroke-opacity=".30"/>
+<path d="M27 97V55q0-28 28-28h53m747 0h50q28 0 28 28v43m0 329v38q0 28-28 28h-51m-746 0H55q-28 0-28-28v-41" fill="none" stroke="#91d9ff" stroke-opacity=".64" stroke-width="2"/>
+
+<g transform="translate(552 263)" filter="url(#drop)">
+<circle r="193" fill="#0d2133" stroke="#72b9d8" stroke-width="2"/><circle r="177" fill="none" stroke="#5eaecc" stroke-opacity=".68"/>
+<g fill="none" stroke="#477eaa" opacity=".7"><ellipse rx="122" ry="176"/><ellipse rx="57" ry="176"/><path d="M-176 0h352m-330-74h307m-307 148h307M0-176v352"/></g>
+<g clip-path="url(#world)" stroke="#9de1e2" stroke-width="1.7" fill="url(#land)">
+<path d="m-171-96 15-12 20 3 17-15 33 3 21 11 1 18 17 16-19 16-16 2-4 18-17 6 5 21-15 1-16-19-14 1-15-22-6-19Z"/>
+<path d="m-91 6 18-4 14 12 24 3 9 23-15 18-21 16-17 40-14 4 1-26-12-29 3-33Z"/>
+<path d="m-20-125 23-22 39 1 11 21-21 19-25 5-7 18-14-6 7-20Z"/>
+<path d="m13-59 9-25 32-16 32 7 26-16 30 7 25-17 17 12 8 37-26 16-25-10-10 20-13 5-2 19-13 20-17-17-10-18-23-4-5-16-17 8-13-4Z"/>
+<path d="m19-32 33 8 14 21 10 9-5 21-13 25-17 19-8-22-12-16 3-18-16-15-6-21Z"/>
+<path d="m111 45 21-9 20 18 12 17-20 11-19 12-25-3-11-10 8-18Z"/><path d="m112 5 25 2 15 13-12 4-24-9Z"/>
+</g>
+<g fill="none" stroke="#d3fcfc" stroke-width="1.6" stroke-dasharray="3 7" opacity=".75"><path d="M-125-48Q-13-143 93-30M-74 52Q-1-27 50-34m43 4q20 64 46 104"/></g>
+<g fill="#d8fff5" stroke="#69f4d2" stroke-width="2"><circle cx="-125" cy="-48" r="5"/><circle cx="50" cy="-34" r="5"/><circle cx="93" cy="-30" r="5"/><circle cx="139" cy="74" r="5"/></g>
+</g>
+<text x="72" y="148" font-family="ui-monospace, monospace" fill="#d0f0fc" font-size="46" font-weight="700" letter-spacing="4">ATLAS</text><text x="74" y="178" font-family="ui-monospace, monospace" fill="#a1d6e6" font-size="15" letter-spacing="2">GEOGRAPHIC DATA</text><path d="M75 203h164l31 23h40" fill="none" stroke="#91d9ff" opacity=".65"/><g fill="#95dcee"><circle cx="76" cy="254" r="3"/><circle cx="76" cy="276" r="3"/><circle cx="76" cy="298" r="3"/></g><text x="89" y="259" font-family="ui-monospace, monospace" fill="#aacde2" font-size="12" letter-spacing="2">REGIONS</text><text x="89" y="281" font-family="ui-monospace, monospace" fill="#aacde2" font-size="12" letter-spacing="2">BOUNDARIES</text><text x="89" y="303" font-family="ui-monospace, monospace" fill="#aacde2" font-size="12" letter-spacing="2">COORDINATES</text></svg>

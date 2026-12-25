@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520"><title>Ventum — textile storefront illustration</title><defs>
+  <linearGradient id="cover-bg" x2="1" y2="1"><stop stop-color="#443122"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+  <radialGradient id="cover-glow"><stop stop-color="#f6c999" stop-opacity=".25"/><stop offset="1" stop-color="#f6c999" stop-opacity="0"/></radialGradient>
+  <pattern id="cover-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#f6c999" opacity=".13"/></pattern>
+  <filter id="drop"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#080510" flood-opacity=".65"/></filter><linearGradient id="cloth1" x2=".8" y2="1"><stop stop-color="#d48776"/><stop offset=".57" stop-color="#a45d65"/><stop offset="1" stop-color="#634051"/></linearGradient><linearGradient id="cloth2" x2=".7" y2="1"><stop stop-color="#c4a8d8"/><stop offset=".6" stop-color="#897ba9"/><stop offset="1" stop-color="#524865"/></linearGradient>
+</defs><rect width="960" height="520" fill="url(#cover-bg)"/><rect width="960" height="520" fill="url(#cover-grid)"/><ellipse cx="518" cy="233" rx="472" ry="267" fill="url(#cover-glow)"/>
+<rect x="27" y="27" width="906" height="466" rx="17" fill="none" stroke="#f6c999" stroke-opacity=".30"/>
+<path d="M27 97V55q0-28 28-28h53m747 0h50q28 0 28 28v43m0 329v38q0 28-28 28h-51m-746 0H55q-28 0-28-28v-41" fill="none" stroke="#f6c999" stroke-opacity=".64" stroke-width="2"/>
+
+<g filter="url(#drop)">
+<rect x="102" y="102" width="755" height="327" rx="18" fill="#1d1920" stroke="#77626b" stroke-width="1.5"/>
+<path d="M102 148h755" stroke="#574454" stroke-width="1.5"/>
+<text x="130" y="132" font-family="ui-monospace, monospace" fill="#fff0da" font-size="20" font-weight="700" letter-spacing="3">VENTUM</text><text x="697" y="131" font-family="ui-monospace, monospace" fill="#e8bb96" font-size="12" letter-spacing="2">STOREFRONT</text>
+<g>
+<rect x="126" y="170" width="226" height="216" rx="12" fill="#523945" stroke="#ad807c" stroke-width="1.5"/>
+<path d="M126 296q45-92 102-93 50 0 124-32v214H126Z" fill="url(#cloth1)"/>
+<path d="M126 324q61-116 104-98 57 22 122-22m-226 149q73-100 115-90 59 13 111-26m-226 127q75-58 129-65 51-7 97-28" fill="none" stroke="#e7a595" stroke-width="2" opacity=".77"/>
+<rect x="371" y="170" width="226" height="216" rx="12" fill="#35364f" stroke="#a09bbd" stroke-width="1.5"/>
+<path d="M371 191q45 23 102 9 50-11 124 4v181H371Z" fill="url(#cloth2)"/>
+<path d="M371 250q50-31 104-11 56 22 122 6m-226 42q63-31 114-14 55 17 112 9m-226 45q70-24 124-13 48 11 102 6" fill="none" stroke="#c7bceb" stroke-width="2" opacity=".72"/>
+</g>
+<rect x="620" y="170" width="214" height="216" rx="12" fill="#34262b" stroke="#8f6d6c" stroke-width="1.5"/><text x="643" y="207" font-family="ui-monospace, monospace" fill="#f6dbc3" font-size="15" letter-spacing="2">CHECKOUT</text>
+<path d="M643 229h155m-155 24h130" stroke="#af8988" stroke-width="3" stroke-linecap="round"/>
+<rect x="641" y="277" width="52" height="38" rx="8" fill="#e3b48e" stroke="#b98e88" stroke-width="1.5"/><text x="654" y="301" font-family="ui-monospace, monospace" fill="#362127" font-size="16" font-weight="700">AM</text><rect x="701" y="277" width="52" height="38" rx="8" fill="#4a333c" stroke="#b98e88" stroke-width="1.5"/><text x="714" y="301" font-family="ui-monospace, monospace" fill="#f7daca" font-size="16">EN</text><rect x="760" y="277" width="52" height="38" rx="8" fill="#4a333c" stroke="#b98e88" stroke-width="1.5"/><text x="773" y="301" font-family="ui-monospace, monospace" fill="#f7daca" font-size="16">RU</text>
+<text x="643" y="348" font-family="ui-monospace, monospace" fill="#ebc2ab" font-size="11" letter-spacing="1.3">LANGUAGE ADAPTER</text>
+</g><text x="71" y="470" font-family="ui-monospace, monospace" fill="#ebc8aa" font-size="14" letter-spacing="2">05  /  COMMERCE &amp; LOCALIZATION</text></svg>
