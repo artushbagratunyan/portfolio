@@ -10,10 +10,8 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=motion-details">
-  <link rel="stylesheet" href="./chapters.css?v=w211-1">
+  <link rel="stylesheet" href="./chapters.css?v=portfolio-clean">
   <script src="./app.js?v=motion-details-2" defer></script>
-  <script src="./chapters.js?v=1" defer></script>
-  <script src="./paint-orbit.js?v=w211-1" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -21,7 +19,7 @@
 <a class="skip" href="#work">Skip to selected work</a>
 <header class="shell header" id="top">
   <a href="#top" class="brand" aria-label="Artush Bagratunyan, home"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M3 26 11 8l8 18M7 20h9m5-12h5a4 4 0 0 1 0 8h-5m0 0h6a5 5 0 0 1 0 10h-6m0-18v18" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>ARTUSH<span class="mint">.</span></span></a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#studio">Studio</a><a href="#notes">Notes</a><a href="#about">About</a><a href="#stack">Stack</a><span class="nav-beam" aria-hidden="true"></span></nav>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#build">Build</a><a href="#notes">Notes</a><a href="#about">About</a><a href="#stack">Stack</a><span class="nav-beam" aria-hidden="true"></span></nav>
   <a class="head-link" href="https://github.com/artushbagratunyan">GitHub <span aria-hidden="true">↗</span></a>
 </header>
 <main>
@@ -128,51 +126,8 @@
 </article></div>
   </section>
 
-  <section id="studio" class="shell section chapter" aria-labelledby="studio-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Orbit a silver Mercedes-Benz E-Class W211 and try different paint finishes.</p></div>
-    <div class="lab" data-finish="gloss" style="--paint:#a8b2bd;--paint-hi:#eff5fc;--paint-lo:#5e6874">
-      <figure class="lab-view">
-        <div class="lab-readout"><span>MERCEDES-BENZ E-CLASS / W211</span><span id="paint-readout" aria-live="polite">W211 silver / Gloss</span></div>
-        <svg class="lab-car" viewBox="0 0 740 390" role="img" aria-labelledby="car-title">
-          <title id="car-title">Mercedes-Benz E-Class W211, illustrated side profile</title>
-          <defs>
-            <linearGradient id="w211-flat-paint" x2="0%" y2="100%"><stop class="paint-hi"/><stop offset=".46" class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
-            <linearGradient id="w211-flat-matte" x2="0%" y2="100%"><stop class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
-            <g id="w211-flat-wheel"><circle r="37" fill="#0a1014" stroke="#45545a" stroke-width="2"/><circle r="26" fill="#192329" stroke="#a2b0ba" stroke-width="2"/><path d="M0-23 5-6 22-7 9 3 14 20 0 10-14 20-9 3-22-7-5-6Z" fill="#9eadb8"/><circle r="5" fill="#303b43"/></g>
-          </defs>
-          <path d="M45 307h650m-570 17h490" stroke="#79f2d3" opacity=".2"/>
-          <ellipse cx="377" cy="293" rx="251" ry="13" fill="#080e12" opacity=".72"/>
-          <use href="#w211-flat-wheel" x="223" y="256"/><use href="#w211-flat-wheel" x="537" y="256"/>
-          <path class="w211-flat-body" d="M114 243l10-38 35-13 80-11 72-41q27-12 49-12l53 1q29 1 57 21l43 34 65 13q36 5 47 25l6 24-12 14-44 7a38 38 0 1 0-75 0H260a38 38 0 1 0-74 0l-49-2z" stroke="#9cabb4" stroke-width="1.6"/>
-          <path d="m257 181 59-35q22-10 58-9l1 44zm127-44 28 1q25 1 55 22l28 21-111 0z" fill="#33464f" stroke="#afbcc4" stroke-width="2"/>
-          <path d="m376 184-3 74m115-72-19 69m-199-66-11 64m40-51h18m90 0h18m-139 18h197" fill="none" stroke="#485460" stroke-width="2"/>
-          <path d="m125 207 32-10 4 10-37 10z" fill="#d35d64"/><path d="m586 203q15 2 24 10l-4 6-19-5z" fill="#ddecfb"/>
-        </svg>
-        <canvas id="lab-orbit" class="lab-orbit" role="img" aria-label="Stylized Mercedes-Benz W211 showing the selected paint and finish. Use the view buttons to rotate it." hidden></canvas>
-        <div class="orbit-controls" role="group" aria-label="3D camera controls" hidden><button type="button" data-orbit="left" aria-label="Rotate left">←</button><button type="button" data-orbit="right" aria-label="Rotate right">→</button><button type="button" data-orbit="reset">Reset view</button></div>
-        <figcaption>2D fallback · Illustrated Mercedes-Benz W211</figcaption>
-      </figure>
-      <div class="lab-controls">
-        <p class="eyebrow mint">STUDIO CONTROLS</p><h3>Make it yours.</h3>
-        <div class="lab-options" hidden>
-          <fieldset><legend>Body paint</legend><div class="lab-swatches">
-            <label><input type="radio" name="paint" value="Glacier mint" data-tones="#48b7a4,#b5f9e9,#245954"><span style="--chip:#48b7a4"></span>Glacier mint</label>
-            <label><input type="radio" name="paint" value="Ember red" data-tones="#b45155,#ffada2,#672d39"><span style="--chip:#b45155"></span>Ember red</label>
-            <label><input type="radio" name="paint" value="W211 silver" checked data-tones="#a8b2bd,#eff5fc,#5e6874"><span style="--chip:#a8b2bd"></span>W211 silver</label>
-            <label><input type="radio" name="paint" value="Deep blue" data-tones="#527ac5,#b4cdff,#273d6d"><span style="--chip:#527ac5"></span>Deep blue</label>
-          </div></fieldset>
-          <fieldset><legend>Finish</legend><div class="lab-finishes">
-            <label><input type="radio" name="finish" value="gloss" checked><span>Gloss</span></label>
-            <label><input type="radio" name="finish" value="matte"><span>Matte</span></label>
-          </div></fieldset>
-          <button type="button" id="lab-reset">Reset preview <span aria-hidden="true">↺</span></button>
-        </div>
-        <noscript><p>The default finish is shown. Enable JavaScript to try the controls.</p></noscript>
-      </div>
-    </div>
-  </section>
   <section id="build" class="shell section chapter" aria-labelledby="build-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">03</span> / UNDER THE HOOD</p><h2 id="build-title">From catalog to studio<span class="mint">.</span></h2></div><p>One GarageX flow, three decisions. Open a step to see what happens behind the interface.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / UNDER THE HOOD</p><h2 id="build-title">From catalog to studio<span class="mint">.</span></h2></div><p>One GarageX flow, three decisions. Open a step to see what happens behind the interface.</p></div>
     <div class="flow-notes">
       <details open><summary><span class="flow-num">01</span><span>Pick a vehicle<small>Catalog → selection</small></span></summary><div class="flow-body"><p>The catalog ties each entry to a specific vehicle variant. The studio can use that same identity to choose a preview and, where available, a matching 3D model.</p><p class="flow-takeaway">The tradeoff: offer a usable preview without pretending every car has a dedicated model.</p></div></details>
       <details><summary><span class="flow-num">02</span><span>Save it to a garage<small>Django REST Framework → PostgreSQL</small></span></summary><div class="flow-body"><p>A catalog entry describes the vehicle. The private garage record holds the user’s copy and its customization data. That keeps personal choices separate from the shared catalog.</p><p class="flow-takeaway">The tradeoff: let two users start with the same car and personalize it independently.</p></div></details>
@@ -181,7 +136,7 @@
     <a class="text-link chapter-link" href="https://github.com/artushbagratunyan/GarageX/tree/dev">Explore the GarageX source <span aria-hidden="true">↗</span></a>
   </section>
   <section id="notes" class="shell section chapter" aria-labelledby="notes-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">04</span> / CONTRIBUTION NOTES</p><h2 id="notes-title">Small changes, real work<span class="mint">.</span></h2></div><p>Four decisions from team repositories, with links to the changes themselves.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">03</span> / CONTRIBUTION NOTES</p><h2 id="notes-title">Small changes, real work<span class="mint">.</span></h2></div><p>Four decisions from team repositories, with links to the changes themselves.</p></div>
     <div class="note-grid">
       <article><p class="eyebrow mint">01 / EASY LEARN</p><h3>Make progress survive a reload.</h3><p>A completed lesson shouldn’t disappear when the page refreshes. I worked on recording HTML mission attempts and completions on the server and using that progress to unlock the next mission.</p><a class="text-link" href="https://github.com/artushbagratunyan/easy-learn/pull/38">Inspect PR #38 ↗</a></article>
       <article><p class="eyebrow mint">02 / ATLAS</p><h3>Separate map data from map appearance.</h3><p>I worked on data loading and validation on the backend, and on coordinate helpers and palettes on the frontend. The two pull requests show both sides of that boundary.</p><div class="note-links"><a class="text-link" href="https://github.com/Aramo03/Atlas-Project/pull/4">Data PR #4 ↗</a><a class="text-link" href="https://github.com/Aramo03/Atlas-Project/pull/16">Map PR #16 ↗</a></div></article>
@@ -190,16 +145,16 @@
     </div>
   </section>
   <section id="about" class="shell section" aria-labelledby="about-title">
-    <div class="about-panel"><div><p class="eyebrow"><span class="mint">05</span> / APPROACH</p><h2 id="about-title">About me<span class="mint">.</span></h2></div>
+    <div class="about-panel"><div><p class="eyebrow"><span class="mint">04</span> / APPROACH</p><h2 id="about-title">About me<span class="mint">.</span></h2></div>
     <div class="about-copy"><p>I’m Artush, a full-stack developer in Armenia. I work with React and Next.js on the frontend and Python and Django on the backend.</p><p>I like building things people can try for themselves: a different finish on a 3D car, a small coding mission, or a map they can explore.</p></div></div>
   </section>
   <section id="stack" class="shell section" aria-labelledby="stack-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">06</span> / TOOLKIT</p><h2 id="stack-title">What I use<span class="mint">.</span></h2></div><p>Tools I’ve used in the projects above.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">05</span> / TOOLKIT</p><h2 id="stack-title">What I use<span class="mint">.</span></h2></div><p>Tools I’ve used in the projects above.</p></div>
     <dl class="stack-grid"><div><dt>Frontend</dt><dd>React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS</dd></div><div><dt>Backend &amp; data</dt><dd>Python, Django, Django REST Framework, PostgreSQL, SQLite</dd></div><div><dt>Interactive 3D</dt><dd>Three.js, React Three Fiber</dd></div><div><dt>Testing &amp; delivery</dt><dd>Playwright, Git, GitHub Actions, Docker</dd></div></dl>
   </section>
 
   <section id="now" class="shell section chapter" aria-labelledby="now-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">07</span> / WORK IN PROGRESS</p><h2 id="now-title">What I’m exploring<span class="mint">.</span></h2></div><p>A look at the parts of GarageX that are still evolving.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">06</span> / WORK IN PROGRESS</p><h2 id="now-title">What I’m exploring<span class="mint">.</span></h2></div><p>A look at the parts of GarageX that are still evolving.</p></div>
     <div class="journal">
       <article><span class="journal-tag">01 / VEHICLE COVERAGE</span><h3>Beyond one demo car.</h3><p>Build up a catalog around vehicles seen in Armenia, with model-specific assets where possible and a useful photo view where a model isn’t ready.</p></article>
       <article><span class="journal-tag">02 / STUDIO DETAILS</span><h3>Keep the details in place.</h3><p>Make an Armenian plate sit where it belongs, whether the visitor is looking at a still image or rotating a 3D model.</p></article>
@@ -207,7 +162,7 @@
     </div>
   </section>
 </main>
-<footer class="shell footer"><div><p class="eyebrow"><span class="mint">08</span> / CONNECT</p><h2>Find me on GitHub<span class="mint">.</span></h2></div><a class="button primary" href="https://github.com/artushbagratunyan">@artushbagratunyan <span aria-hidden="true">↗</span></a><nav class="foot-nav" aria-label="Explore the portfolio"><a href="#work">Work</a><a href="#studio">Paint Lab</a><a href="#build">GarageX build</a><a href="#notes">Team notes</a><a href="#stack">Stack</a><a href="#now">In progress</a></nav><div class="footline"><span>ARTUSH BAGRATUNYAN</span><a href="#top">Back to top ↑</a></div></footer>
+<footer class="shell footer"><div><p class="eyebrow"><span class="mint">07</span> / CONNECT</p><h2>Find me on GitHub<span class="mint">.</span></h2></div><a class="button primary" href="https://github.com/artushbagratunyan">@artushbagratunyan <span aria-hidden="true">↗</span></a><nav class="foot-nav" aria-label="Explore the portfolio"><a href="#work">Work</a><a href="#build">GarageX build</a><a href="#notes">Team notes</a><a href="#stack">Stack</a><a href="#now">In progress</a></nav><div class="footline"><span>ARTUSH BAGRATUNYAN</span><a href="#top">Back to top ↑</a></div></footer>
 <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="dialog-close" type="button" data-close>Close <span aria-hidden="true">×</span></button><p class="eyebrow" id="dialog-meta"></p><h2 id="dialog-title"></h2><p id="dialog-detail"></p><a class="text-link" id="dialog-link"></a></div></dialog>
 </body>
 </html>
