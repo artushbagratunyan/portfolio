@@ -63,3 +63,5 @@ html[data-page-motion=on][data-page-motion-override=true] .lab-shine{transition-
 .orbit-controls button{min-width:44px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:#111b20;color:var(--mint);font:inherit;font-size:.83rem;cursor:pointer}
 .orbit-controls button:hover,.orbit-controls button:focus-visible{border-color:var(--mint)}
 .orbit-controls button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+
+.w211-flat-body{fill:url(#w211-flat-paint)}.lab[data-finish=matte] .w211-flat-body{fill:url(#w211-flat-matte)}

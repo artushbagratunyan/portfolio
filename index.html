@@ -10,10 +10,10 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=motion-details">
-  <link rel="stylesheet" href="./chapters.css?v=3d-1">
+  <link rel="stylesheet" href="./chapters.css?v=w211-1">
   <script src="./app.js?v=motion-details-2" defer></script>
   <script src="./chapters.js?v=1" defer></script>
-  <script src="./paint-orbit.js?v=1" defer></script>
+  <script src="./paint-orbit.js?v=w211-1" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -129,41 +129,36 @@
   </section>
 
   <section id="studio" class="shell section chapter" aria-labelledby="studio-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Orbit an original 3D coupe and try different paint finishes, right here.</p></div>
-    <div class="lab" data-finish="gloss" style="--paint:#48b7a4;--paint-hi:#b5f9e9;--paint-lo:#245954">
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Orbit a silver Mercedes-Benz E-Class W211 and try different paint finishes.</p></div>
+    <div class="lab" data-finish="gloss" style="--paint:#a8b2bd;--paint-hi:#eff5fc;--paint-lo:#5e6874">
       <figure class="lab-view">
-        <div class="lab-readout"><span>GARAGEX / PAINT STUDY</span><span id="paint-readout" aria-live="polite">Glacier mint / Gloss</span></div>
-        <svg class="lab-car" viewBox="0 0 740 390" role="img" aria-labelledby="car-title car-desc">
-          <title id="car-title">Paint lab coupe</title><desc id="car-desc">An original side-profile drawing of a coupe under a studio light. Controls change the body paint and its finish.</desc>
+        <div class="lab-readout"><span>MERCEDES-BENZ E-CLASS / W211</span><span id="paint-readout" aria-live="polite">W211 silver / Gloss</span></div>
+        <svg class="lab-car" viewBox="0 0 740 390" role="img" aria-labelledby="car-title">
+          <title id="car-title">Mercedes-Benz E-Class W211, illustrated side profile</title>
           <defs>
-            <radialGradient id="lab-light"><stop stop-color="#38685e" stop-opacity=".78"/><stop offset="1" stop-color="#162826" stop-opacity="0"/></radialGradient>
-            <linearGradient id="lab-paint" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop class="paint-hi"/><stop offset=".31" class="paint-mid"/><stop offset=".53" class="paint-hi"/><stop offset=".60" class="paint-mid"/><stop offset=".87" class="paint-lo"/><stop offset="1" class="paint-mid"/></linearGradient>
-            <linearGradient id="lab-matte" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
-            <linearGradient id="lab-glass" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#a5cbc8"/><stop offset=".22" stop-color="#425d61"/><stop offset="1" stop-color="#121e25"/></linearGradient>
-            <g id="lab-wheel"><circle r="44" fill="#080d10" stroke="#46595c" stroke-width="2"/><circle r="32" fill="#101a20" stroke="#84999b" stroke-width="2"/><circle r="23" fill="none" stroke="#43585b"/><path d="M0-30 6-9 29-10 12 3 18 24 0 12-18 24-12 3-29-10-6-9Z" fill="#7c9295" stroke="#253336" stroke-width="2"/><circle r="7" fill="#171f25" stroke="#acc2bf"/></g>
+            <linearGradient id="w211-flat-paint" x2="0%" y2="100%"><stop class="paint-hi"/><stop offset=".46" class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
+            <linearGradient id="w211-flat-matte" x2="0%" y2="100%"><stop class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
+            <g id="w211-flat-wheel"><circle r="37" fill="#0a1014" stroke="#45545a" stroke-width="2"/><circle r="26" fill="#192329" stroke="#a2b0ba" stroke-width="2"/><path d="M0-23 5-6 22-7 9 3 14 20 0 10-14 20-9 3-22-7-5-6Z" fill="#9eadb8"/><circle r="5" fill="#303b43"/></g>
           </defs>
-          <ellipse cx="367" cy="188" rx="345" ry="169" fill="url(#lab-light)"/>
-          <g fill="none" stroke="#79f2d3" opacity=".16"><path d="M50 310h640M21 337h698M98 290h544M185 252l-90 85m183-85-35 85m128-85v85m95-85 36 85m57-85 90 85"/><path d="M80 96v-17h17m546 0h17v17M80 278v17h17m546 0h17v-17"/></g>
-          <ellipse cx="373" cy="302" rx="282" ry="19" fill="#080e12" opacity=".78"/>
-          <use href="#lab-wheel" x="202" y="257"/><use href="#lab-wheel" x="555" y="257"/>
-          <path class="lab-body" stroke="#afd6cc" stroke-width="1.4" d="M115 249l12-42 38-13 67-14 67-46q22-15 54-17l69 1q31 1 55 20l46 39 73 10 32 17 13 24-4 29-35 14h-5a44 44 0 1 0-84 0H244a44 44 0 1 0-84 0h-25z"/>
-          <path d="m250 180 58-40q19-12 46-13l35 1-5 51zm149-52 24 1q27 2 48 18l35 30-112 2z" fill="url(#lab-glass)" stroke="#192c31" stroke-width="3"/>
-          <path class="lab-shine" d="M141 220q73-29 134-29l240-3 91 14M257 223l225-8" fill="none" stroke="#f2fff8" stroke-width="2.2" stroke-linecap="round" opacity=".64"/>
-          <path d="M390 185l-9 41 4 37m-136 3 246-3m-82-65h19" fill="none" stroke="#11252b" stroke-width="2.4" opacity=".75"/>
-          <path d="m605 199 19 9 7 12-26-7z" fill="#e4fff4"/><path d="m129 208 27-8-6 13-24 7z" fill="#ff7778"/>
-          <path d="M259 286h232" stroke="#79f2d3" opacity=".36" stroke-dasharray="2 7"/>
+          <path d="M45 307h650m-570 17h490" stroke="#79f2d3" opacity=".2"/>
+          <ellipse cx="377" cy="293" rx="251" ry="13" fill="#080e12" opacity=".72"/>
+          <use href="#w211-flat-wheel" x="223" y="256"/><use href="#w211-flat-wheel" x="537" y="256"/>
+          <path class="w211-flat-body" d="M114 243l10-38 35-13 80-11 72-41q27-12 49-12l53 1q29 1 57 21l43 34 65 13q36 5 47 25l6 24-12 14-44 7a38 38 0 1 0-75 0H260a38 38 0 1 0-74 0l-49-2z" stroke="#9cabb4" stroke-width="1.6"/>
+          <path d="m257 181 59-35q22-10 58-9l1 44zm127-44 28 1q25 1 55 22l28 21-111 0z" fill="#33464f" stroke="#afbcc4" stroke-width="2"/>
+          <path d="m376 184-3 74m115-72-19 69m-199-66-11 64m40-51h18m90 0h18m-139 18h197" fill="none" stroke="#485460" stroke-width="2"/>
+          <path d="m125 207 32-10 4 10-37 10z" fill="#d35d64"/><path d="m586 203q15 2 24 10l-4 6-19-5z" fill="#ddecfb"/>
         </svg>
-        <canvas id="lab-orbit" class="lab-orbit" role="img" aria-label="Interactive 3D coupe showing the selected paint and finish. Use the view buttons to rotate it." hidden></canvas>
+        <canvas id="lab-orbit" class="lab-orbit" role="img" aria-label="Stylized Mercedes-Benz W211 showing the selected paint and finish. Use the view buttons to rotate it." hidden></canvas>
         <div class="orbit-controls" role="group" aria-label="3D camera controls" hidden><button type="button" data-orbit="left" aria-label="Rotate left">←</button><button type="button" data-orbit="right" aria-label="Rotate right">→</button><button type="button" data-orbit="reset">Reset view</button></div>
-        <figcaption>2D fallback · Illustrated preview of the GarageX concept</figcaption>
+        <figcaption>2D fallback · Illustrated Mercedes-Benz W211</figcaption>
       </figure>
       <div class="lab-controls">
         <p class="eyebrow mint">STUDIO CONTROLS</p><h3>Make it yours.</h3>
         <div class="lab-options" hidden>
           <fieldset><legend>Body paint</legend><div class="lab-swatches">
-            <label><input type="radio" name="paint" value="Glacier mint" checked data-tones="#48b7a4,#b5f9e9,#245954"><span style="--chip:#48b7a4"></span>Glacier mint</label>
+            <label><input type="radio" name="paint" value="Glacier mint" data-tones="#48b7a4,#b5f9e9,#245954"><span style="--chip:#48b7a4"></span>Glacier mint</label>
             <label><input type="radio" name="paint" value="Ember red" data-tones="#b45155,#ffada2,#672d39"><span style="--chip:#b45155"></span>Ember red</label>
-            <label><input type="radio" name="paint" value="Moon silver" data-tones="#929fae,#eff7ff,#404d59"><span style="--chip:#929fae"></span>Moon silver</label>
+            <label><input type="radio" name="paint" value="W211 silver" checked data-tones="#a8b2bd,#eff5fc,#5e6874"><span style="--chip:#a8b2bd"></span>W211 silver</label>
             <label><input type="radio" name="paint" value="Deep blue" data-tones="#527ac5,#b4cdff,#273d6d"><span style="--chip:#527ac5"></span>Deep blue</label>
           </div></fieldset>
           <fieldset><legend>Finish</legend><div class="lab-finishes">
