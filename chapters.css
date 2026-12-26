@@ -1,0 +1,55 @@
+
+/* Long-form portfolio chapters. The project covers and Strata retain their existing styles. */
+.chapter{padding-block:clamp(44px,7vw,92px) clamp(36px,6vw,75px)}
+.chapter h3{font-size:clamp(1.35rem,2.4vw,2.15rem);line-height:1.12;letter-spacing:-.04em}
+.lab,.flow-notes,.note-grid,.journal{min-width:0}
+.lab{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.lab-view{margin:0;min-width:0;display:grid;grid-template-rows:auto 1fr auto;background:radial-gradient(ellipse at 50% 48%,#172b2a,#10191e 75%);align-items:center}
+.lab-readout{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 16px;padding:clamp(13px,3vw,27px);font:.72rem/1.4 var(--mono);letter-spacing:.07em;color:var(--muted)}
+#paint-readout{color:var(--mint)}
+.lab-car{display:block;width:100%;height:auto;max-height:460px}
+.lab-view figcaption{font:.68rem/1.5 var(--mono);color:var(--muted);padding:12px clamp(13px,3vw,27px);border-top:1px solid var(--line)}
+.lab-controls{padding:clamp(20px,3.5vw,42px);border-left:1px solid var(--line);display:grid;align-content:center;gap:8px}
+.lab-controls>h3{margin-bottom:14px}
+.lab-options[hidden]{display:none}
+.lab-options{display:grid;gap:18px}
+.lab-options fieldset{margin:0;padding:0;border:0;min-width:0}
+.lab-options legend{font-size:.85rem;color:var(--muted);margin-bottom:8px}
+.lab-options label,.lab-options button{font:inherit;color:var(--ink);cursor:pointer}
+.lab-swatches,.lab-finishes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.lab-swatches label,.lab-finishes label{position:relative;border:1px solid var(--line);min-height:42px;border-radius:6px;display:flex;align-items:center;gap:7px;padding:6px 8px;font-size:.77rem;line-height:1.2}
+.lab-options input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.lab-options label:has(input:checked){border-color:var(--mint);background:#1a312f}
+.lab-options label:has(input:focus-visible){outline:2px solid var(--mint);outline-offset:3px}
+.lab-swatches label>span{width:12px;height:12px;flex:0 0 12px;border-radius:50%;background:var(--chip);border:1px solid #ffffff47}
+.lab-options button{justify-self:start;background:none;border:0;padding:5px 0;color:var(--mint);font-size:.84rem;text-decoration:underline;text-underline-offset:4px}
+.lab-options button span{margin-left:6px}
+.paint-hi{stop-color:var(--paint-hi)}.paint-mid{stop-color:var(--paint)}.paint-lo{stop-color:var(--paint-lo)}
+.lab-body{fill:url(#lab-paint)}.lab[data-finish=matte] .lab-body{fill:url(#lab-matte)}.lab[data-finish=matte] .lab-shine{opacity:.12}
+html[data-page-motion=on] .lab-shine{transition:opacity .25s ease}
+html[data-page-motion=on][data-page-motion-override=true] .lab-shine{transition-duration:.25s!important}
+.flow-notes{border-block:1px solid var(--line)}
+.flow-notes details+details{border-top:1px solid var(--line)}
+.flow-notes summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(14px,4vw,42px);cursor:pointer;padding:clamp(15px,3vw,26px) 12px;font-size:clamp(1.12rem,2vw,1.8rem);font-weight:740}
+.flow-notes summary::-webkit-details-marker{display:none}
+.flow-notes summary::after{content:"+";height:32px;width:32px;display:grid;place-items:center;font:1.15rem var(--mono);border:1px solid var(--line);border-radius:50%;color:var(--mint)}
+.flow-notes details[open] summary::after{content:"−"}
+.flow-notes summary:hover,.flow-notes details[open] summary{background:#131f23}
+.flow-num{font:.86rem var(--mono);color:var(--mint)}
+.flow-notes small{display:block;margin-top:4px;font:.74rem/1.45 var(--mono);color:var(--muted)}
+.flow-body{padding:0 clamp(16px,5vw,72px) 25px;background:#131f23;color:var(--muted)}
+.flow-body p{max-width:69ch}.flow-body .flow-takeaway{color:var(--ink);margin-top:12px;border-left:2px solid var(--mint);padding-left:12px}
+.chapter-link{margin-top:20px}
+.note-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.note-grid article,.journal article{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:13px;padding:clamp(19px,3.4vw,43px);border:1px solid var(--line);background:var(--panel);border-radius:8px}
+.note-grid article>p:not(.eyebrow),.journal p{color:var(--muted);max-width:52ch}
+.note-grid article>a,.note-links{margin-top:auto;padding-top:5px}
+.note-links,.foot-nav{display:flex;flex-wrap:wrap;gap:10px 21px}
+.journal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.journal article{border-top:2px solid #42776d}
+.journal-tag{font:.71rem/1.4 var(--mono);letter-spacing:.08em;color:var(--mint)}
+.foot-nav{grid-column:1/-1;color:var(--muted);font-size:.88rem}
+.foot-nav a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--mint)}
+@media(max-width:850px){.lab{grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr)}.lab-controls{padding:20px}.journal{grid-template-columns:1fr}.journal article{padding:22px}}
+@media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.lab-controls{border-left:0;border-top:1px solid var(--line)}.note-grid{grid-template-columns:1fr}.lab-readout{font-size:.64rem}}
+@media(max-width:530px){.header nav a[href="#about"],.header nav a[href="#stack"]{display:none}.head-link{font-size:.69rem}.header{gap:8px}.header nav{gap:10px}}

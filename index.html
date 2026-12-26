@@ -10,7 +10,9 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=motion-details">
+  <link rel="stylesheet" href="./chapters.css?v=1">
   <script src="./app.js?v=motion-details-2" defer></script>
+  <script src="./chapters.js?v=1" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -18,7 +20,7 @@
 <a class="skip" href="#work">Skip to selected work</a>
 <header class="shell header" id="top">
   <a href="#top" class="brand" aria-label="Artush Bagratunyan, home"><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M3 26 11 8l8 18M7 20h9m5-12h5a4 4 0 0 1 0 8h-5m0 0h6a5 5 0 0 1 0 10h-6m0-18v18" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span>ARTUSH<span class="mint">.</span></span></a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#stack">Stack</a><span class="nav-beam" aria-hidden="true"></span></nav>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#studio">Studio</a><a href="#notes">Notes</a><a href="#about">About</a><a href="#stack">Stack</a><span class="nav-beam" aria-hidden="true"></span></nav>
   <a class="head-link" href="https://github.com/artushbagratunyan">GitHub <span aria-hidden="true">↗</span></a>
 </header>
 <main>
@@ -124,16 +126,90 @@
   <details class="no-script-case" id="case-ventum"><summary>Project notes</summary><p>Ventum is a team-built e-commerce project. My contribution was the backend language adapter for Idram, not the payment integration as a whole. I added Django tests for all three supported languages, the English default when no language is supplied, and rejection of unsupported languages.</p></details>
 </article></div>
   </section>
+
+  <section id="studio" class="shell section chapter" aria-labelledby="studio-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Try a small, interactive sketch of the GarageX customization idea right here.</p></div>
+    <div class="lab" data-finish="gloss" style="--paint:#48b7a4;--paint-hi:#b5f9e9;--paint-lo:#245954">
+      <figure class="lab-view">
+        <div class="lab-readout"><span>GARAGEX / PAINT STUDY</span><span id="paint-readout" aria-live="polite">Glacier mint / Gloss</span></div>
+        <svg class="lab-car" viewBox="0 0 740 390" role="img" aria-labelledby="car-title car-desc">
+          <title id="car-title">Paint lab coupe</title><desc id="car-desc">An original side-profile drawing of a coupe under a studio light. Controls change the body paint and its finish.</desc>
+          <defs>
+            <radialGradient id="lab-light"><stop stop-color="#38685e" stop-opacity=".78"/><stop offset="1" stop-color="#162826" stop-opacity="0"/></radialGradient>
+            <linearGradient id="lab-paint" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop class="paint-hi"/><stop offset=".31" class="paint-mid"/><stop offset=".53" class="paint-hi"/><stop offset=".60" class="paint-mid"/><stop offset=".87" class="paint-lo"/><stop offset="1" class="paint-mid"/></linearGradient>
+            <linearGradient id="lab-matte" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop class="paint-mid"/><stop offset="1" class="paint-lo"/></linearGradient>
+            <linearGradient id="lab-glass" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#a5cbc8"/><stop offset=".22" stop-color="#425d61"/><stop offset="1" stop-color="#121e25"/></linearGradient>
+            <g id="lab-wheel"><circle r="44" fill="#080d10" stroke="#46595c" stroke-width="2"/><circle r="32" fill="#101a20" stroke="#84999b" stroke-width="2"/><circle r="23" fill="none" stroke="#43585b"/><path d="M0-30 6-9 29-10 12 3 18 24 0 12-18 24-12 3-29-10-6-9Z" fill="#7c9295" stroke="#253336" stroke-width="2"/><circle r="7" fill="#171f25" stroke="#acc2bf"/></g>
+          </defs>
+          <ellipse cx="367" cy="188" rx="345" ry="169" fill="url(#lab-light)"/>
+          <g fill="none" stroke="#79f2d3" opacity=".16"><path d="M50 310h640M21 337h698M98 290h544M185 252l-90 85m183-85-35 85m128-85v85m95-85 36 85m57-85 90 85"/><path d="M80 96v-17h17m546 0h17v17M80 278v17h17m546 0h17v-17"/></g>
+          <ellipse cx="373" cy="302" rx="282" ry="19" fill="#080e12" opacity=".78"/>
+          <use href="#lab-wheel" x="202" y="257"/><use href="#lab-wheel" x="555" y="257"/>
+          <path class="lab-body" stroke="#afd6cc" stroke-width="1.4" d="M115 249l12-42 38-13 67-14 67-46q22-15 54-17l69 1q31 1 55 20l46 39 73 10 32 17 13 24-4 29-35 14h-5a44 44 0 1 0-84 0H244a44 44 0 1 0-84 0h-25z"/>
+          <path d="m250 180 58-40q19-12 46-13l35 1-5 51zm149-52 24 1q27 2 48 18l35 30-112 2z" fill="url(#lab-glass)" stroke="#192c31" stroke-width="3"/>
+          <path class="lab-shine" d="M141 220q73-29 134-29l240-3 91 14M257 223l225-8" fill="none" stroke="#f2fff8" stroke-width="2.2" stroke-linecap="round" opacity=".64"/>
+          <path d="M390 185l-9 41 4 37m-136 3 246-3m-82-65h19" fill="none" stroke="#11252b" stroke-width="2.4" opacity=".75"/>
+          <path d="m605 199 19 9 7 12-26-7z" fill="#e4fff4"/><path d="m129 208 27-8-6 13-24 7z" fill="#ff7778"/>
+          <path d="M259 286h232" stroke="#79f2d3" opacity=".36" stroke-dasharray="2 7"/>
+        </svg>
+        <figcaption>Illustrated concept · 2D demo, not the full GarageX app</figcaption>
+      </figure>
+      <div class="lab-controls">
+        <p class="eyebrow mint">STUDIO CONTROLS</p><h3>Make it yours.</h3>
+        <div class="lab-options" hidden>
+          <fieldset><legend>Body paint</legend><div class="lab-swatches">
+            <label><input type="radio" name="paint" value="Glacier mint" checked data-tones="#48b7a4,#b5f9e9,#245954"><span style="--chip:#48b7a4"></span>Glacier mint</label>
+            <label><input type="radio" name="paint" value="Ember red" data-tones="#b45155,#ffada2,#672d39"><span style="--chip:#b45155"></span>Ember red</label>
+            <label><input type="radio" name="paint" value="Moon silver" data-tones="#929fae,#eff7ff,#404d59"><span style="--chip:#929fae"></span>Moon silver</label>
+            <label><input type="radio" name="paint" value="Deep blue" data-tones="#527ac5,#b4cdff,#273d6d"><span style="--chip:#527ac5"></span>Deep blue</label>
+          </div></fieldset>
+          <fieldset><legend>Finish</legend><div class="lab-finishes">
+            <label><input type="radio" name="finish" value="gloss" checked><span>Gloss</span></label>
+            <label><input type="radio" name="finish" value="matte"><span>Matte</span></label>
+          </div></fieldset>
+          <button type="button" id="lab-reset">Reset preview <span aria-hidden="true">↺</span></button>
+        </div>
+        <noscript><p>The default finish is shown. Enable JavaScript to try the controls.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section id="build" class="shell section chapter" aria-labelledby="build-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">03</span> / UNDER THE HOOD</p><h2 id="build-title">From catalog to studio<span class="mint">.</span></h2></div><p>One GarageX flow, three decisions. Open a step to see what happens behind the interface.</p></div>
+    <div class="flow-notes">
+      <details open><summary><span class="flow-num">01</span><span>Pick a vehicle<small>Catalog → selection</small></span></summary><div class="flow-body"><p>The catalog ties each entry to a specific vehicle variant. The studio can use that same identity to choose a preview and, where available, a matching 3D model.</p><p class="flow-takeaway">The tradeoff: offer a usable preview without pretending every car has a dedicated model.</p></div></details>
+      <details><summary><span class="flow-num">02</span><span>Save it to a garage<small>Django REST Framework → PostgreSQL</small></span></summary><div class="flow-body"><p>A catalog entry describes the vehicle. The private garage record holds the user’s copy and its customization data. That keeps personal choices separate from the shared catalog.</p><p class="flow-takeaway">The tradeoff: let two users start with the same car and personalize it independently.</p></div></details>
+      <details><summary><span class="flow-num">03</span><span>Switch the view<small>Next.js → photo or Three.js scene</small></span></summary><div class="flow-body"><p>A 2D photo and a 3D model can frame the same car differently. I worked on making the view feel consistent across the two modes and on giving each mode its own plate placement.</p><p class="flow-takeaway">The tradeoff: align what the user sees without forcing a photo to behave like a 3D model.</p></div></details>
+    </div>
+    <a class="text-link chapter-link" href="https://github.com/artushbagratunyan/GarageX/tree/dev">Explore the GarageX source <span aria-hidden="true">↗</span></a>
+  </section>
+  <section id="notes" class="shell section chapter" aria-labelledby="notes-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">04</span> / CONTRIBUTION NOTES</p><h2 id="notes-title">Small changes, real work<span class="mint">.</span></h2></div><p>Four decisions from team repositories, with links to the changes themselves.</p></div>
+    <div class="note-grid">
+      <article><p class="eyebrow mint">01 / EASY LEARN</p><h3>Make progress survive a reload.</h3><p>A completed lesson shouldn’t disappear when the page refreshes. I worked on recording HTML mission attempts and completions on the server and using that progress to unlock the next mission.</p><a class="text-link" href="https://github.com/artushbagratunyan/easy-learn/pull/38">Inspect PR #38 ↗</a></article>
+      <article><p class="eyebrow mint">02 / ATLAS</p><h3>Separate map data from map appearance.</h3><p>I worked on data loading and validation on the backend, and on coordinate helpers and palettes on the frontend. The two pull requests show both sides of that boundary.</p><div class="note-links"><a class="text-link" href="https://github.com/Aramo03/Atlas-Project/pull/4">Data PR #4 ↗</a><a class="text-link" href="https://github.com/Aramo03/Atlas-Project/pull/16">Map PR #16 ↗</a></div></article>
+      <article><p class="eyebrow mint">03 / GEKO</p><h3>Localize the interface, not just a page.</h3><p>Language choice affects the parts visitors see first. My contribution included the header, footer, homepage hero, and translations across Armenian, English, and Russian.</p><a class="text-link" href="https://github.com/Aramo03/geko-project/pull/50">Inspect PR #50 ↗</a></article>
+      <article><p class="eyebrow mint">04 / VENTUM</p><h3>Translate checkout language at the boundary.</h3><p>I mapped storefront locales to Idram’s expected language codes and tested all three supported languages, the English default, and rejection of unsupported values.</p><a class="text-link" href="https://github.com/Aramo03/ventum-project/pull/36">Inspect PR #36 ↗</a></article>
+    </div>
+  </section>
   <section id="about" class="shell section" aria-labelledby="about-title">
-    <div class="about-panel"><div><p class="eyebrow"><span class="mint">02</span> / APPROACH</p><h2 id="about-title">About me<span class="mint">.</span></h2></div>
+    <div class="about-panel"><div><p class="eyebrow"><span class="mint">05</span> / APPROACH</p><h2 id="about-title">About me<span class="mint">.</span></h2></div>
     <div class="about-copy"><p>I’m Artush, a full-stack developer in Armenia. I work with React and Next.js on the frontend and Python and Django on the backend.</p><p>I like building things people can try for themselves: a different finish on a 3D car, a small coding mission, or a map they can explore.</p></div></div>
   </section>
   <section id="stack" class="shell section" aria-labelledby="stack-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">03</span> / TOOLKIT</p><h2 id="stack-title">What I use<span class="mint">.</span></h2></div><p>Tools I’ve used in the projects above.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">06</span> / TOOLKIT</p><h2 id="stack-title">What I use<span class="mint">.</span></h2></div><p>Tools I’ve used in the projects above.</p></div>
     <dl class="stack-grid"><div><dt>Frontend</dt><dd>React, Next.js, Vite, TypeScript, JavaScript, Tailwind CSS</dd></div><div><dt>Backend &amp; data</dt><dd>Python, Django, Django REST Framework, PostgreSQL, SQLite</dd></div><div><dt>Interactive 3D</dt><dd>Three.js, React Three Fiber</dd></div><div><dt>Testing &amp; delivery</dt><dd>Playwright, Git, GitHub Actions, Docker</dd></div></dl>
   </section>
+
+  <section id="now" class="shell section chapter" aria-labelledby="now-title">
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">07</span> / WORK IN PROGRESS</p><h2 id="now-title">What I’m exploring<span class="mint">.</span></h2></div><p>A look at the parts of GarageX that are still evolving.</p></div>
+    <div class="journal">
+      <article><span class="journal-tag">01 / VEHICLE COVERAGE</span><h3>Beyond one demo car.</h3><p>Build up a catalog around vehicles seen in Armenia, with model-specific assets where possible and a useful photo view where a model isn’t ready.</p></article>
+      <article><span class="journal-tag">02 / STUDIO DETAILS</span><h3>Keep the details in place.</h3><p>Make an Armenian plate sit where it belongs, whether the visitor is looking at a still image or rotating a 3D model.</p></article>
+      <article><span class="journal-tag">03 / LEARNING 3D</span><h3>Model a recognizable silhouette.</h3><p>I’m learning Blender with the VAZ 2107 as a starting point. The aim is to go from a recognizable shape to an asset that works in a web studio.</p></article>
+    </div>
+  </section>
 </main>
-<footer class="shell footer"><div><p class="eyebrow"><span class="mint">04</span> / CONNECT</p><h2>Find me on GitHub<span class="mint">.</span></h2></div><a class="button primary" href="https://github.com/artushbagratunyan">@artushbagratunyan <span aria-hidden="true">↗</span></a><div class="footline"><span>ARTUSH BAGRATUNYAN</span><a href="#top">Back to top ↑</a></div></footer>
+<footer class="shell footer"><div><p class="eyebrow"><span class="mint">08</span> / CONNECT</p><h2>Find me on GitHub<span class="mint">.</span></h2></div><a class="button primary" href="https://github.com/artushbagratunyan">@artushbagratunyan <span aria-hidden="true">↗</span></a><nav class="foot-nav" aria-label="Explore the portfolio"><a href="#work">Work</a><a href="#studio">Paint Lab</a><a href="#build">GarageX build</a><a href="#notes">Team notes</a><a href="#stack">Stack</a><a href="#now">In progress</a></nav><div class="footline"><span>ARTUSH BAGRATUNYAN</span><a href="#top">Back to top ↑</a></div></footer>
 <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="dialog-close" type="button" data-close>Close <span aria-hidden="true">×</span></button><p class="eyebrow" id="dialog-meta"></p><h2 id="dialog-title"></h2><p id="dialog-detail"></p><a class="text-link" id="dialog-link"></a></div></dialog>
 </body>
 </html>
