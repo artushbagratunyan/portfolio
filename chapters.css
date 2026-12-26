@@ -53,3 +53,13 @@ html[data-page-motion=on][data-page-motion-override=true] .lab-shine{transition-
 @media(max-width:850px){.lab{grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr)}.lab-controls{padding:20px}.journal{grid-template-columns:1fr}.journal article{padding:22px}}
 @media(max-width:640px){.lab{grid-template-columns:minmax(0,1fr)}.lab-controls{border-left:0;border-top:1px solid var(--line)}.note-grid{grid-template-columns:1fr}.lab-readout{font-size:.64rem}}
 @media(max-width:530px){.header nav a[href="#about"],.header nav a[href="#stack"]{display:none}.head-link{font-size:.69rem}.header{gap:8px}.header nav{gap:10px}}
+
+/* Progressive enhancement: a real orbitable mesh replaces the original SVG only when ready. */
+.lab-view:has(.lab-orbit:not([hidden])){grid-template-rows:auto minmax(0,1fr) auto auto}
+.lab-car-fallback,.lab-orbit[hidden],.orbit-controls[hidden]{display:none}
+.lab-orbit{display:block;width:100%;height:auto;aspect-ratio:1.9;max-height:460px;touch-action:pan-y;cursor:grab}
+.lab-orbit.dragging{cursor:grabbing}
+.orbit-controls{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;padding:1px 13px 14px}
+.orbit-controls button{min-width:44px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:#111b20;color:var(--mint);font:inherit;font-size:.83rem;cursor:pointer}
+.orbit-controls button:hover,.orbit-controls button:focus-visible{border-color:var(--mint)}
+.orbit-controls button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}

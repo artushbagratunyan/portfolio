@@ -10,9 +10,10 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=motion-details">
-  <link rel="stylesheet" href="./chapters.css?v=1">
+  <link rel="stylesheet" href="./chapters.css?v=3d-1">
   <script src="./app.js?v=motion-details-2" defer></script>
   <script src="./chapters.js?v=1" defer></script>
+  <script src="./paint-orbit.js?v=1" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -128,7 +129,7 @@
   </section>
 
   <section id="studio" class="shell section chapter" aria-labelledby="studio-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Try a small, interactive sketch of the GarageX customization idea right here.</p></div>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">02</span> / INTERACTIVE DEMO</p><h2 id="studio-title">The paint lab<span class="mint">.</span></h2></div><p>Orbit an original 3D coupe and try different paint finishes, right here.</p></div>
     <div class="lab" data-finish="gloss" style="--paint:#48b7a4;--paint-hi:#b5f9e9;--paint-lo:#245954">
       <figure class="lab-view">
         <div class="lab-readout"><span>GARAGEX / PAINT STUDY</span><span id="paint-readout" aria-live="polite">Glacier mint / Gloss</span></div>
@@ -152,7 +153,9 @@
           <path d="m605 199 19 9 7 12-26-7z" fill="#e4fff4"/><path d="m129 208 27-8-6 13-24 7z" fill="#ff7778"/>
           <path d="M259 286h232" stroke="#79f2d3" opacity=".36" stroke-dasharray="2 7"/>
         </svg>
-        <figcaption>Illustrated concept · 2D demo, not the full GarageX app</figcaption>
+        <canvas id="lab-orbit" class="lab-orbit" role="img" aria-label="Interactive 3D coupe showing the selected paint and finish. Use the view buttons to rotate it." hidden></canvas>
+        <div class="orbit-controls" role="group" aria-label="3D camera controls" hidden><button type="button" data-orbit="left" aria-label="Rotate left">←</button><button type="button" data-orbit="right" aria-label="Rotate right">→</button><button type="button" data-orbit="reset">Reset view</button></div>
+        <figcaption>2D fallback · Illustrated preview of the GarageX concept</figcaption>
       </figure>
       <div class="lab-controls">
         <p class="eyebrow mint">STUDIO CONTROLS</p><h3>Make it yours.</h3>
