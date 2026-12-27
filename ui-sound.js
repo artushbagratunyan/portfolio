@@ -80,8 +80,9 @@
       if (!el || el===toggle) return;
       if (el.matches("[data-case]") && dialog?.open) play("open");
       else if (el.matches("#build summary,.no-script-case summary")) play("fold");
-      else if (el.matches('.header nav a[href^="#"],.foot-nav a[href^="#"],.mast-notes a[href^="#"],#page-motion,#motion-toggle')) play("tap");
+      else if (el.matches('.header nav a[href^="#"],.foot-nav a[href^="#"],.mast-notes a[href^="#"],#page-motion')) play("tap");
     });
+    document.addEventListener("save-flow:start",()=>play("tap"));
     dialog?.addEventListener("close",()=>play("close"));
     sync();
     controls.hidden=false;

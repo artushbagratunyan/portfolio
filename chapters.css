@@ -38,3 +38,51 @@
 .sound-controls button:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 .sound-controls small{font-size:.69rem;color:var(--muted)}
 .sound-controls button[aria-pressed=false] .sound-wave{opacity:.3}
+
+/* GarageX save-flow: three illustrated layers, one user-triggered animation. */
+.flow-hero-wrap{margin-bottom:clamp(28px,4vw,50px)}
+.flow-hero{overflow:hidden;border:1px solid var(--line);border-radius:10px;background:radial-gradient(ellipse at 50% 62%,#18362f 0%,#111e23 50%,var(--panel) 81%)}
+.flow-hero-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:clamp(15px,3vw,32px) clamp(15px,3.3vw,39px) 0}
+.flow-hero-head h2{font-size:clamp(1.15rem,2.8vw,2.4rem);letter-spacing:-.035em;margin-top:7px}
+.flow-kicker{color:var(--mint);font-size:clamp(.57rem,1.15vw,.70rem)}
+.flow-kicker>span{display:inline-block;width:6px;height:6px;margin:0 5px 2px 0;border-radius:50%;background:var(--mint)}
+.flow-hero-steps{font:500 .69rem/1.5 var(--mono);color:var(--muted);white-space:nowrap}
+.flow-hero-steps span{color:var(--mint)}
+.flow-hero-visual{position:relative;width:min(100%,755px);margin:auto}
+.flow-hero-art{display:block;width:100%;height:auto;pointer-events:none}
+.flow-art-label,.flow-art-tech{font:600 10px var(--mono);letter-spacing:.08em;fill:#b3ceca;text-anchor:middle}
+.flow-art-tech{font-size:11px;text-anchor:start;fill:#a4c8bf}
+.flow-art-app{font:700 15px var(--sans);fill:var(--ink)}
+.flow-store-copy{font:700 14px var(--sans);fill:#b8d0cb}
+.flow-store-row{fill:#111e24;stroke:#48766b}
+.flow-store-check{opacity:.22}
+.flow-layer-outline{fill:none;stroke:#98ffe4;stroke-width:2;opacity:0}
+.flow-guide{opacity:.48}
+.flow-pulse{opacity:0;stroke-dasharray:.16 1;stroke-dashoffset:.16}
+.flow-save[hidden]{display:none}
+.flow-save{position:absolute;top:55%;left:50%;transform:translate(-50%,-50%);min-height:44px;padding:6px 14px;white-space:nowrap;border-radius:7px;border:1px solid #8ef9d9;background:var(--mint);color:#0d201e;font:800 clamp(.73rem,1.3vw,.92rem)/1.1 var(--sans);cursor:pointer}
+.flow-save span{margin-left:4px}
+.flow-save:hover{background:#a6fbe5}
+.flow-save:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.flow-save[aria-disabled=true]{cursor:wait}
+.flow-hero-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;min-height:49px;padding:10px clamp(14px,3.3vw,39px);border-top:1px solid var(--line);color:var(--muted);font:500 clamp(.61rem,1.1vw,.72rem)/1.55 var(--mono)}
+#flow-status{color:var(--mint)}
+.flow-hero[data-phase=saved] .flow-store-row{fill:#1d463e;stroke:#79f2d3}
+.flow-hero[data-phase=saved] .flow-store-check,.flow-hero[data-phase=saved] .flow-store .flow-layer-outline{opacity:1}
+.flow-hero[data-phase=running] .flow-pulse{animation:flow-hero-pulse .94s linear forwards}
+.flow-hero[data-phase=running] .flow-interface .flow-layer-outline{animation:flow-layer-lift .42s ease-out both}
+.flow-hero[data-phase=running] .flow-api .flow-layer-outline{animation:flow-layer-lift .47s .30s ease-out both}
+.flow-hero[data-phase=running] .flow-store .flow-layer-outline{animation:flow-layer-lift .42s .67s ease-out both}
+@keyframes flow-hero-pulse{0%{opacity:1;stroke-dashoffset:.16}88%{opacity:1}100%{opacity:0;stroke-dashoffset:-1}}
+@keyframes flow-layer-lift{0%,100%{opacity:0}35%{opacity:1}}
+@media(max-width:540px){
+ .flow-hero-head{display:block}
+ .flow-hero-steps{margin-top:7px;font-size:.64rem}
+ .flow-art-label{font-size:13px}
+ .flow-art-tech{display:none}
+ .flow-store-copy{font-size:18px}
+ .flow-save{top:53.5%;padding-inline:9px}
+}
+@media(prefers-reduced-motion:reduce){
+ .flow-hero[data-phase=running] .flow-pulse,.flow-hero[data-phase=running] .flow-layer-outline{animation:none!important}
+}
