@@ -10,8 +10,9 @@
   <meta property="og:type" content="website">
   <link rel="icon" href="./art/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css?v=motion-details">
-  <link rel="stylesheet" href="./chapters.css?v=portfolio-clean">
+  <link rel="stylesheet" href="./chapters.css?v=ui-sound-1">
   <script src="./app.js?v=motion-details-2" defer></script>
+  <script src="./ui-sound.js?v=1" defer></script>
   <title>Artush Bagratunyan — Full-Stack Developer</title>
 </head>
 <body>
@@ -51,10 +52,10 @@
     </figure>
   </section>
   <section id="work" class="shell section" aria-labelledby="work-title">
-    <div class="section-heading"><div><p class="eyebrow"><span class="mint">01</span> / PORTFOLIO</p><h2 id="work-title">Selected work<span class="mint">.</span></h2></div><div class="work-tools"><p>One personal build and four team projects. Each card shows what I worked on.</p><div class="motion-controls" id="page-motion-controls" hidden>
+    <div class="section-heading"><div><p class="eyebrow"><span class="mint">01</span> / PORTFOLIO</p><h2 id="work-title">Selected work<span class="mint">.</span></h2></div><div class="work-tools"><p>One personal build and four team projects. Each card shows what I worked on.</p><div class="work-preferences"><div class="motion-controls" id="page-motion-controls" hidden>
       <button id="page-motion" type="button" aria-pressed="false"><span class="motion-dot" aria-hidden="true"></span><span id="page-motion-label">Motion off</span></button>
       <small id="page-motion-hint">Enable to animate on scroll</small>
-    </div></div></div>
+    </div><div class="sound-controls" hidden><button id="sound-toggle" type="button" aria-label="Sound effects" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path class="sound-wave" d="M16 9a4 4 0 0 1 0 6m2-9a8 8 0 0 1 0 12"/></svg><span>Sound <span id="sound-state">off</span></span></button><small id="sound-mode">Click sounds only</small></div></div></div></div>
     <div class="projects" aria-label="Project case studies"><article class="project project-featured project-garagex">
   <a class="project-art" href="#case-garagex" data-case="garagex" aria-label="Read about GarageX">
     <span class="project-brand" aria-hidden="true"><img class="project-brand-mark" src="./art/garagex-mark.svg" alt="" width="120" height="120"><span class="project-brand-word">Garage<span>X</span></span></span>

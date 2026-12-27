@@ -29,3 +29,12 @@
 @media(max-width:640px){.note-grid{grid-template-columns:1fr}}
 @media(max-width:530px){.header nav a[href="#about"],.header nav a[href="#stack"]{display:none}.head-link{font-size:.69rem}.header{gap:8px}.header nav{gap:10px}}
 
+
+/* Sound is independent of page motion and never starts by itself. */
+.work-preferences{display:flex;flex-wrap:wrap;align-items:flex-start;gap:11px 16px}
+.sound-controls:not([hidden]){display:grid;justify-items:start;align-content:start;gap:4px}
+.sound-controls button{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:inherit;font-size:.79rem;cursor:pointer}
+.sound-controls button:hover,.sound-controls button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+.sound-controls button:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.sound-controls small{font-size:.69rem;color:var(--muted)}
+.sound-controls button[aria-pressed=false] .sound-wave{opacity:.3}
